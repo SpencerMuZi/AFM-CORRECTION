@@ -1,0 +1,4 @@
+-r requirements-data.txt
+# Install a CUDA-compatible torch build first using https://pytorch.org/get-started/locally/
+torch>=2.4,<3
+tqdm>=4.66,<5

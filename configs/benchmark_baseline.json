@@ -1,0 +1,10 @@
+{
+  "name": "DriftNet",
+  "checkpoint": "DriftNet/out/driftnet_x.pt",
+  "implementation": "DriftNet/scripts/model.py",
+  "inference": "native prep followed by full-width forward; final dx stage",
+  "splits": ["test_id", "test_drift_ood", "test_zero"],
+  "family_scope": "generation_config.train_families",
+  "scoring": "afm_exp.objectives.evaluate_loader; common geometric resampling and GT valid mask",
+  "note": "Default reference for new comparisons. Historical v4 baseline is a separate model. Compare frozen checkpoints first; architectural claims require matched training."
+}

@@ -1,0 +1,29 @@
+# Local environments, credentials, caches and OS metadata
+__pycache__/
+*.py[cod]
+.venv/
+.envs/
+.env
+.env.*
+!.env.example
+.aws/
+.codex/
+.agents/
+.DS_Store
+*.pid
+*.lock
+
+# Generated scan arrays and training artifacts (recreate using the scripts)
+/runs/
+/data/samples/
+/data/surfaces/
+/data/drift_validation_v4/
+/reports/**/*.pt
+/reports/**/fixture_runs/
+/reports/*gpu_load*/
+/reports/generalization_v5_shared_probe/
+*.tar.gz
+*.zip
+
+# Keep the numerical repository separate from cross-project reporting outputs
+/汇报材料*/

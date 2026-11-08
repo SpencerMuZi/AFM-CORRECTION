@@ -1,0 +1,7 @@
+.................../home/lichongkai/miniforge3/envs/afm-exp1/lib/python3.12/multiprocessing/popen_fork.py:66: DeprecationWarning: This process (pid=1294148) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+.............s.................
+----------------------------------------------------------------------
+Ran 50 tests in 24.181s
+
+OK (skipped=1)

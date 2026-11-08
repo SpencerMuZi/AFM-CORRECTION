@@ -1,0 +1,30 @@
+{
+  "seed": 20261104,
+  "selection": [
+    [
+      "test_drift_ood",
+      "test_drift_ood__particles__0003__d00",
+      "jump: median candidate MAE"
+    ],
+    [
+      "test_drift_ood",
+      "test_drift_ood__hole_array__0000__d00",
+      "chirp: median candidate MAE"
+    ],
+    [
+      "test_drift_ood",
+      "test_drift_ood__periodic_grating__0000__d01",
+      "piecewise: median candidate MAE"
+    ],
+    [
+      "test_drift_ood",
+      "test_drift_ood__steps_mesa__0001__d01",
+      "Largest candidate MAE regression vs control"
+    ],
+    [
+      "test_zero",
+      "test_zero__aperiodic_grating__0002__d00",
+      "Largest candidate zero height disturbance"
+    ]
+  ]
+}

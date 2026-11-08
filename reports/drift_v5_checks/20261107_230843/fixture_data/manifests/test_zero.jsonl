@@ -1,0 +1,2 @@
+{"id": "test_zero_periodic_grating", "family": "periodic_grating", "surface_id": "test_zero_periodic_grating", "npz": "test_zero_periodic_grating.npz", "drift_kind": "zero"}
+{"id": "test_zero_fractal", "family": "fractal", "surface_id": "test_zero_fractal", "npz": "test_zero_fractal.npz", "drift_kind": "zero"}

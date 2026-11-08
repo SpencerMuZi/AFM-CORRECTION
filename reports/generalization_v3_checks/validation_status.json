@@ -1,0 +1,37 @@
+{
+  "formal_training_started": false,
+  "optimizer_updates": 360,
+  "cpu_full_resolution_preflight": {
+    "passed": 12,
+    "shape": [
+      2,
+      1,
+      180,
+      384
+    ]
+  },
+  "unit_tests": {
+    "total": 32,
+    "passed": 32,
+    "skipped": 0,
+    "execution": "outside sandbox; real tensor IPC tests passed"
+  },
+  "cuda_amp_and_six_job_memory_verified": true,
+  "shell_syntax_and_development_full_schedule_dry_runs": "passed",
+  "source_sha256": {
+    "train.py": "4c7b5c356378177b52f37a2041aafaa0957f09b75a23cf906bf4feeacb625966",
+    "run_ablations.py": "9077219353a8f7e8be82959fcb6ef1eb98086b37ad012a2c1c81dec59e6cc34a",
+    "run_generalization_v3.sh": "269dffccbaa5ae08f4f4a7c72b2866ede2a3cdca2f335bdb5b5d2a1caadc1edd",
+    "summarize_development.py": "709718a7aa3882e05432e7c369f4b973609f3b177855bb939a9b136779e0452d",
+    "afm_exp/__init__.py": "eed6f4d2063d00f379d39ade8eb3afe047aedb0aaf9f342fb52f097c4d9aa738",
+    "afm_exp/augmentation.py": "fc30ac0f2e693cc0e3bb589a36f569851684d162c26cbbc67aaebe2b842ed41c",
+    "afm_exp/dataset.py": "36aeae9de01a11b6b6b98af0bae7275b2da11c6639ded70856c6d70a9930b2f5",
+    "afm_exp/model.py": "e96ee4ca20607eb829c1d2c663d01b251606516341617a02161990cb3b1cb841",
+    "afm_exp/objectives.py": "7c440858e05150f641f4d9aacfd1e8ae2a548519f7bbdbb4369ed4ec2f490b05",
+    "afm_exp/selection.py": "90744f67bc19456c450bec343bec6bb4b78d366c3e34bf1f946c5c9962e4f147",
+    "afm_exp/synthesis.py": "84c06e396c56949de390561247ed8bc9e1658123e4ea0af617cfac5eced42b71",
+    "afm_exp/visualize.py": "8d0372dd7e9dfa90981b924a1587a3610421de6ecb8adce736c7263e7debc6c5"
+  },
+  "gpu_short_run_optimizer_updates": 360,
+  "gpu_check_summary": "reports/generalization_v3_gpu_load/20261106_150450/summary.json"
+}

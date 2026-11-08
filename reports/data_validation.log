@@ -1,0 +1,37 @@
+validated train: 256 samples
+validated val: 64 samples
+validated test_id: 64 samples
+validated test_shape_ood: 72 samples
+validated test_drift_ood: 64 samples
+validated test_zero: 44 samples
+{
+  "passed": true,
+  "samples_checked": 564,
+  "independent_surfaces_checked": 304,
+  "png_files_verified": 2572,
+  "seed_replays_checked": 46,
+  "counts": {
+    "train": 256,
+    "val": 64,
+    "test_id": 64,
+    "test_shape_ood": 72,
+    "test_drift_ood": 64,
+    "test_zero": 44
+  },
+  "checks": [
+    "finite float32 heights",
+    "CSV/NPZ numerical agreement",
+    "forward sign convention",
+    "mean-centered dx",
+    "dy/dz exactly zero",
+    "valid masks",
+    "disjoint source surfaces",
+    "held-out shape families",
+    "held-out drift families",
+    "zero-drift cases",
+    "noise amplitude",
+    "PNG decoding",
+    "seed replay"
+  ],
+  "interpretation": "Data integrity only; this report does not establish network correction accuracy."
+}

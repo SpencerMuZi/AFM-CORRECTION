@@ -1,0 +1,3 @@
+test_id: macro dx MAE = 2.7130 px
+test_drift_ood: macro dx MAE = 3.1692 px
+test_zero: macro dx MAE = 0.0191 px

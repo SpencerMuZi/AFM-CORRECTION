@@ -1,0 +1,42 @@
+{
+  "purpose": "original seed-0 demo compatibility check only; not a statistical comparison",
+  "rows": [
+    {
+      "family": "grating",
+      "dx_mae_px": 0.6295201809863807,
+      "readme_rounded_expected_px": 0.63,
+      "matches_readme_within_0_015px": true
+    },
+    {
+      "family": "aperiodic",
+      "dx_mae_px": 0.5370064481204153,
+      "readme_rounded_expected_px": 0.54,
+      "matches_readme_within_0_015px": true
+    },
+    {
+      "family": "isolated",
+      "dx_mae_px": 0.19461585789189975,
+      "readme_rounded_expected_px": 0.19,
+      "matches_readme_within_0_015px": true
+    },
+    {
+      "family": "holes",
+      "dx_mae_px": 0.6970620894830767,
+      "readme_rounded_expected_px": 0.7,
+      "matches_readme_within_0_015px": true
+    },
+    {
+      "family": "steps",
+      "dx_mae_px": 0.1597293771677876,
+      "readme_rounded_expected_px": 0.16,
+      "matches_readme_within_0_015px": true
+    },
+    {
+      "family": "fractal",
+      "dx_mae_px": 0.6076024272328826,
+      "readme_rounded_expected_px": 0.61,
+      "matches_readme_within_0_015px": true
+    }
+  ],
+  "all_passed": true
+}

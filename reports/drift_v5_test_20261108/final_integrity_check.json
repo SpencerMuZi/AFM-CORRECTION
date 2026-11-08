@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "models": 38,
+  "trained_runs": 36,
+  "model_scan_pairs_retested": 6080,
+  "all_checkpoint_and_original_evaluation_hashes_unchanged": true,
+  "source_and_input_hashes_unchanged": true,
+  "seed_summary_matches_original": true,
+  "all_report_links_exist": true,
+  "report_bytes": 20387,
+  "artifact_rows": {
+    "seed_metrics.csv": 114,
+    "mean_std.csv": 36,
+    "paired_comparisons.csv": 22,
+    "checkpoint_audit.csv": 36,
+    "by_family.csv": 912,
+    "bootstrap.csv": 48
+  },
+  "report_artifact_sha256": {
+    "make_v5_test_report.py": "5192469bd541020c2fa25adb113330f15f630d7bffa906f62364009340d849ee",
+    "reports/\u7b2c\u4e94\u8f6e\u591a\u79cd\u5b50\u6d4b\u8bd5\u62a5\u544a_20261108.md": "d731b0b2a281a40aef8fd8e589fe4ecfb600e3bb311b9b9a9b0287ffc72c6003",
+    "reports/drift_v5_test_20261108/01_id_ood.png": "f779fd9249440eaa2828551afd2706719201e6cd4e346208990da033ee1b7907",
+    "reports/drift_v5_test_20261108/02_seed_consistency.png": "01dc04cc1740897d08db172cccaee16e09b24556a0f50790b402da6b1b2c42be",
+    "reports/drift_v5_test_20261108/03_zero_and_guards.png": "fe7cafb62e9123abe1b1a5a1f87336e29d24316ebafcc02cea9698345a80c388",
+    "reports/drift_v5_test_20261108/04_correction_examples.png": "645ceee2578d4ba8efbaecfb06e98aa8cd1e0f7cc20780d36cbe1bbb947b8d7b"
+  },
+  "figures_visually_reviewed": 4
+}

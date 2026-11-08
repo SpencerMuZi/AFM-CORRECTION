@@ -1,0 +1,9 @@
+{
+  "models": 2,
+  "paired_scans_per_model": 160,
+  "independently_scored_model_scan_pairs": 320,
+  "max_dx_mae_difference_px": 1.1444091796875e-05,
+  "max_image_rmse_difference_nm": 8.909177172000682e-06,
+  "all_links_exist": true,
+  "all_input_and_checkpoint_hashes_match": true
+}

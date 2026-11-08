@@ -1,0 +1,146 @@
+[
+  {
+    "variant": "aug_reference",
+    "passed": true,
+    "parameter_count": 292947,
+    "shape": [
+      2,
+      1,
+      180,
+      384
+    ],
+    "loss": 10.929817199707031
+  },
+  {
+    "variant": "balanced",
+    "passed": true,
+    "parameter_count": 292947,
+    "shape": [
+      2,
+      1,
+      180,
+      384
+    ],
+    "loss": 10.929817199707031
+  },
+  {
+    "variant": "baseline",
+    "passed": true,
+    "parameter_count": 292947,
+    "shape": [
+      2,
+      1,
+      180,
+      384
+    ],
+    "loss": 16.008827209472656
+  },
+  {
+    "variant": "mixstyle25",
+    "passed": true,
+    "parameter_count": 292947,
+    "shape": [
+      2,
+      1,
+      180,
+      384
+    ],
+    "loss": 10.929817199707031
+  },
+  {
+    "variant": "mixstyle50",
+    "passed": true,
+    "parameter_count": 292947,
+    "shape": [
+      2,
+      1,
+      180,
+      384
+    ],
+    "loss": 10.929817199707031
+  },
+  {
+    "variant": "random25",
+    "passed": true,
+    "parameter_count": 292947,
+    "shape": [
+      2,
+      1,
+      180,
+      384
+    ],
+    "loss": 10.929817199707031
+  },
+  {
+    "variant": "random50",
+    "passed": true,
+    "parameter_count": 292947,
+    "shape": [
+      2,
+      1,
+      180,
+      384
+    ],
+    "loss": 10.929817199707031
+  },
+  {
+    "variant": "row_encoder",
+    "passed": true,
+    "parameter_count": 280707,
+    "shape": [
+      2,
+      1,
+      180,
+      384
+    ],
+    "loss": 10.929817199707031
+  },
+  {
+    "variant": "row_ncc",
+    "passed": true,
+    "parameter_count": 292947,
+    "shape": [
+      2,
+      1,
+      180,
+      384
+    ],
+    "loss": 10.929817199707031
+  },
+  {
+    "variant": "small_only",
+    "passed": true,
+    "parameter_count": 292947,
+    "shape": [
+      2,
+      1,
+      180,
+      384
+    ],
+    "loss": 10.933990478515625
+  },
+  {
+    "variant": "surface_only",
+    "passed": true,
+    "parameter_count": 292947,
+    "shape": [
+      2,
+      1,
+      180,
+      384
+    ],
+    "loss": 16.00419807434082
+  },
+  {
+    "variant": "zero_only",
+    "passed": true,
+    "parameter_count": 292947,
+    "shape": [
+      2,
+      1,
+      180,
+      384
+    ],
+    "loss": 16.008827209472656
+  }
+]

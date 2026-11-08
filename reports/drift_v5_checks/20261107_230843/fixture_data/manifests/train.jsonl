@@ -1,0 +1,2 @@
+{"id": "train_periodic_grating", "family": "periodic_grating", "surface_id": "train_periodic_grating", "npz": "train_periodic_grating.npz", "drift_kind": "creep_shear_wander"}
+{"id": "train_fractal", "family": "fractal", "surface_id": "train_fractal", "npz": "train_fractal.npz", "drift_kind": "creep_shear_wander"}

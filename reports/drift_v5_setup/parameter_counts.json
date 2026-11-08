@@ -1,0 +1,80 @@
+[
+  {
+    "variant": "driftnet_matched",
+    "parameters": 789443,
+    "trainable": 789443,
+    "regularization": {}
+  },
+  {
+    "variant": "gated_attention",
+    "parameters": 318882,
+    "trainable": 318882,
+    "regularization": {}
+  },
+  {
+    "variant": "gated_context",
+    "parameters": 299114,
+    "trainable": 299114,
+    "regularization": {}
+  },
+  {
+    "variant": "gated_control",
+    "parameters": 292962,
+    "trainable": 292962,
+    "regularization": {}
+  },
+  {
+    "variant": "gated_dualscale",
+    "parameters": 341922,
+    "trainable": 341922,
+    "regularization": {}
+  },
+  {
+    "variant": "gated_dynamic",
+    "parameters": 296913,
+    "trainable": 296913,
+    "regularization": {}
+  },
+  {
+    "variant": "gated_dynamic_context",
+    "parameters": 303065,
+    "trainable": 303065,
+    "regularization": {}
+  },
+  {
+    "variant": "gated_dynamic_overlap",
+    "parameters": 296913,
+    "trainable": 296913,
+    "regularization": {}
+  },
+  {
+    "variant": "gated_fixed10",
+    "parameters": 292962,
+    "trainable": 292947,
+    "regularization": {}
+  },
+  {
+    "variant": "gated_identity",
+    "parameters": 292962,
+    "trainable": 292962,
+    "regularization": {
+      "identity": 0.1,
+      "every": 4
+    }
+  },
+  {
+    "variant": "gated_joint",
+    "parameters": 303065,
+    "trainable": 303065,
+    "regularization": {
+      "identity": 0.1,
+      "every": 4
+    }
+  },
+  {
+    "variant": "gated_overlap",
+    "parameters": 292962,
+    "trainable": 292962,
+    "regularization": {}
+  }
+]

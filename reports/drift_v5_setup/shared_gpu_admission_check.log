@@ -1,0 +1,8 @@
+test_shared_gpu_admission_uses_free_memory_instead_of_utilization (tests.test_drift_v5.DriftV5Tests.test_shared_gpu_admission_uses_free_memory_instead_of_utilization) ... ok
+test_six_slot_smoke_refuses_busy_gpus_before_creating_output (tests.test_drift_v5.DriftV5Tests.test_six_slot_smoke_refuses_busy_gpus_before_creating_output) ... ok
+test_dry_run_has_36_unique_jobs_and_does_not_launch (tests.test_drift_v5.DriftV5Tests.test_dry_run_has_36_unique_jobs_and_does_not_launch) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.079s
+
+OK

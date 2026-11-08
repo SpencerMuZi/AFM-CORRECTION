@@ -1,0 +1,8 @@
+train on synthetic, validate on 68 real scans + 3 GT pairs
+step  2000  loss 7.1201  | real dx MAE  0.227 px (max  0.390)  | GT RMSE 1.50 1.22 1.04 nm (mean 1.25)  | synth dx 2.072 dy 0.441 px  [948s]
+step  4000  loss 3.3846  | real dx MAE  0.172 px (max  0.237)  | GT RMSE 1.55 1.09 1.00 nm (mean 1.21)  | synth dx 1.938 dy 0.441 px  [1893s]
+step  6000  loss 2.8900  | real dx MAE  0.127 px (max  0.185)  | GT RMSE 1.49 0.99 0.99 nm (mean 1.16)  | synth dx 1.656 dy 0.441 px  [2840s]
+step  8000  loss 2.7768  | real dx MAE  0.111 px (max  0.153)  | GT RMSE 1.44 0.97 0.94 nm (mean 1.11)  | synth dx 1.543 dy 0.441 px  [3787s]
+step 10000  loss 2.6252  | real dx MAE  0.108 px (max  0.161)  | GT RMSE 1.44 0.95 0.91 nm (mean 1.10)  | synth dx 1.542 dy 0.441 px  [4734s]
+step 12000  loss 2.6040  | real dx MAE  0.107 px (max  0.161)  | GT RMSE 1.44 0.96 0.91 nm (mean 1.10)  | synth dx 1.563 dy 0.441 px  [5680s]
+best real MAE 0.107 px -> out/driftnet_heldout.pt

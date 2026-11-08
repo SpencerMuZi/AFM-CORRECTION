@@ -1,0 +1,7 @@
+{"step": 1, "loss": 4.678050518035889, "curve": 4.31250524520874, "difference": 0.4642689824104309, "image": 0.4182679057121277, "gradient": 0.4975748062133789, "lr": 0.000258262716319083, "elapsed_s": 0.5}
+{"step": 2, "loss": 4.853569984436035, "curve": 4.397918224334717, "difference": 0.8566270470619202, "image": 0.11177179217338562, "gradient": 0.04983982443809509, "lr": 0.00015749999999999998, "elapsed_s": 0.8}
+validation step=2 macro_dx_MAE=2.5531px selection_score=2.4685 best_score=2.4685
+{"step": 3, "loss": 1.6734009981155396, "curve": 1.504166603088379, "difference": 0.22149918973445892, "image": 0.1780088245868683, "gradient": 0.228830486536026, "lr": 5.673728368091698e-05, "elapsed_s": 1.5}
+{"step": 4, "loss": 4.106094837188721, "curve": 3.7137575149536133, "difference": 0.5451748371124268, "image": 0.37995073199272156, "gradient": 0.4375995993614197, "lr": 1.4999999999999999e-05, "elapsed_s": 1.7}
+validation step=4 macro_dx_MAE=2.5489px selection_score=2.4628 best_score=2.4628
+Finished. Best checkpoint: /home/lichongkai/AFM_DriftCorrection_Exp1/reports/drift_v5_checks/20261107_230843/fixture_runs/gated_attention_seed20261104/best.pt

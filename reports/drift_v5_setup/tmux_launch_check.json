@@ -1,0 +1,24 @@
+{
+  "checked_at": "2026-11-07T23:34:25+08:00",
+  "source_hashes_match": true,
+  "unit_tests_passed": 49,
+  "dry_run_jobs": 36,
+  "max_concurrent_jobs": 6,
+  "tmux_version": "3.6",
+  "gpu_last_snapshot": [
+    {
+      "gpu": 0,
+      "memory_used_mib": 5478,
+      "utilization_pct": 99
+    },
+    {
+      "gpu": 1,
+      "memory_used_mib": 3343,
+      "utilization_pct": 95
+    }
+  ],
+  "six_way_smoke_status": "refused_before_launch_because_existing_gpu_tasks_are_busy",
+  "formal_training_started": false,
+  "launch_inside_tmux": "bash run_drift_v5.sh smoke && bash run_drift_v5.sh run",
+  "resume_inside_tmux": "bash run_drift_v5.sh run --resume"
+}

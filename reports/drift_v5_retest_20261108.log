@@ -1,0 +1,40 @@
+Audit complete: driftnet_matched_seed20261104
+Audit complete: driftnet_matched_seed20261105
+Audit complete: driftnet_matched_seed20261106
+Audit complete: gated_control_seed20261104
+Audit complete: gated_control_seed20261105
+Audit complete: gated_control_seed20261106
+Audit complete: gated_fixed10_seed20261104
+Audit complete: gated_fixed10_seed20261105
+Audit complete: gated_fixed10_seed20261106
+Audit complete: gated_dynamic_seed20261104
+Audit complete: gated_dynamic_seed20261105
+Audit complete: gated_dynamic_seed20261106
+Audit complete: gated_overlap_seed20261104
+Audit complete: gated_overlap_seed20261105
+Audit complete: gated_overlap_seed20261106
+Audit complete: gated_context_seed20261104
+Audit complete: gated_context_seed20261105
+Audit complete: gated_context_seed20261106
+Audit complete: gated_attention_seed20261104
+Audit complete: gated_attention_seed20261105
+Audit complete: gated_attention_seed20261106
+Audit complete: gated_dualscale_seed20261104
+Audit complete: gated_dualscale_seed20261105
+Audit complete: gated_dualscale_seed20261106
+Audit complete: gated_dynamic_context_seed20261104
+Audit complete: gated_dynamic_context_seed20261105
+Audit complete: gated_dynamic_context_seed20261106
+Audit complete: gated_dynamic_overlap_seed20261104
+Audit complete: gated_dynamic_overlap_seed20261105
+Audit complete: gated_dynamic_overlap_seed20261106
+Audit complete: gated_identity_seed20261104
+Audit complete: gated_identity_seed20261105
+Audit complete: gated_identity_seed20261106
+Audit complete: gated_joint_seed20261104
+Audit complete: gated_joint_seed20261105
+Audit complete: gated_joint_seed20261106
+Audited 36 runs and two frozen references. Starting frozen inference.
+Retest worker on GPU 0
+Retest worker on GPU 1
+Wrote /home/lichongkai/AFM_DriftCorrection_Exp1/reports/第五轮多种子测试报告_20261108.md

@@ -1,0 +1,44 @@
+{
+  "recorded_at": "2026-11-05T17:38:33.460853+08:00",
+  "installed": true,
+  "scope": "user account",
+  "conda_prefix": "/home/lichongkai/miniforge3",
+  "conda_version": "26.9.4",
+  "environment_name": "afm-exp1",
+  "environment_check": {
+    "checked_at": "2026-11-05T17:34:23.444216+08:00",
+    "python_executable": "/home/lichongkai/miniforge3/envs/afm-exp1/bin/python",
+    "python": "3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]",
+    "numpy": "2.5.4",
+    "pillow": "12.3.0",
+    "torch": "2.11.0+cu128",
+    "cuda_runtime": "12.8",
+    "cuda_available": true,
+    "gpu_names": [
+      "NVIDIA GeForce RTX 4090",
+      "NVIDIA GeForce RTX 4090"
+    ],
+    "cuda_amp_backward_passed": true
+  },
+  "pip_check_passed": true,
+  "existing_project_tests": {
+    "passed": 8,
+    "failed": 0,
+    "log": "reports/server_unit_tests.log"
+  },
+  "bash_initialized": true,
+  "base_auto_activate": false,
+  "training": {
+    "status": "running",
+    "started_at": "2026-11-05T17:36:25+08:00",
+    "physical_gpu_index": 1,
+    "launcher_pid": 652216,
+    "command": "CUDA_VISIBLE_DEVICES=1 OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=1 bash run_training.sh",
+    "budget_steps": 20000,
+    "first_validation_step": 500,
+    "first_validation_macro_dx_mae_px": 3.9888364793732762,
+    "best_checkpoint_exists": true,
+    "last_checkpoint_exists": true,
+    "automatic_evaluation": true
+  }
+}

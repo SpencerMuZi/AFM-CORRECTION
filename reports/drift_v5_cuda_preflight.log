@@ -1,0 +1,13 @@
+cuda forward/backward passed: driftnet_matched (789,443 parameters)
+cuda forward/backward passed: gated_control (292,962 parameters)
+cuda forward/backward passed: gated_fixed10 (292,962 parameters)
+cuda forward/backward passed: gated_dynamic (296,913 parameters)
+cuda forward/backward passed: gated_overlap (292,962 parameters)
+cuda forward/backward passed: gated_context (299,114 parameters)
+cuda forward/backward passed: gated_attention (318,882 parameters)
+cuda forward/backward passed: gated_dualscale (341,922 parameters)
+cuda forward/backward passed: gated_dynamic_context (303,065 parameters)
+cuda forward/backward passed: gated_dynamic_overlap (296,913 parameters)
+cuda forward/backward passed: gated_identity (292,962 parameters)
+cuda forward/backward passed: gated_joint (303,065 parameters)
+Checks passed: /home/lichongkai/AFM_DriftCorrection_Exp1/reports/drift_v5_checks/20261107_231047

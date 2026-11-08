@@ -1,0 +1,15 @@
+train on synthetic, validate on 68 real scans + 3 GT pairs
+step  2000  loss 8.3470  | real dx MAE  0.282 px (max  0.411)  | GT RMSE 1.70 1.41 1.23 nm (mean 1.45)  | synth dx 2.240 dy 0.441 px  [948s]
+step  4000  loss 3.6919  | real dx MAE  0.504 px (max  0.650)  | GT RMSE 2.05 1.68 1.62 nm (mean 1.79)  | synth dx 1.605 dy 0.441 px  [1895s]
+step  6000  loss 2.9849  | real dx MAE  0.125 px (max  0.179)  | GT RMSE 1.46 1.00 0.95 nm (mean 1.13)  | synth dx 1.441 dy 0.441 px  [2843s]
+step  8000  loss 2.7747  | real dx MAE  0.120 px (max  0.163)  | GT RMSE 1.47 1.01 0.93 nm (mean 1.14)  | synth dx 1.427 dy 0.441 px  [3790s]
+step 10000  loss 2.5926  | real dx MAE  0.124 px (max  0.182)  | GT RMSE 1.45 0.95 0.95 nm (mean 1.11)  | synth dx 1.404 dy 0.441 px  [4737s]
+step 12000  loss 2.5111  | real dx MAE  0.162 px (max  0.223)  | GT RMSE 1.52 1.03 0.96 nm (mean 1.17)  | synth dx 1.349 dy 0.441 px  [5684s]
+step 14000  loss 2.4089  | real dx MAE  0.105 px (max  0.159)  | GT RMSE 1.43 0.95 0.89 nm (mean 1.09)  | synth dx 1.430 dy 0.441 px  [6631s]
+step 16000  loss 2.3471  | real dx MAE  0.102 px (max  0.150)  | GT RMSE 1.42 0.96 0.89 nm (mean 1.09)  | synth dx 1.262 dy 0.441 px  [7580s]
+step 18000  loss 2.2573  | real dx MAE  0.111 px (max  0.166)  | GT RMSE 1.44 0.96 0.90 nm (mean 1.10)  | synth dx 1.316 dy 0.441 px  [8527s]
+step 20000  loss 2.2522  | real dx MAE  0.105 px (max  0.169)  | GT RMSE 1.42 0.96 0.91 nm (mean 1.10)  | synth dx 1.238 dy 0.441 px  [9474s]
+step 22000  loss 2.1986  | real dx MAE  0.102 px (max  0.158)  | GT RMSE 1.42 0.96 0.90 nm (mean 1.09)  | synth dx 1.259 dy 0.441 px  [10421s]
+step 24000  loss 2.1639  | real dx MAE  0.103 px (max  0.153)  | GT RMSE 1.43 0.96 0.90 nm (mean 1.10)  | synth dx 1.253 dy 0.441 px  [11368s]
+step 25000  loss 2.1642  | real dx MAE  0.102 px (max  0.149)  | GT RMSE 1.43 0.96 0.90 nm (mean 1.10)  | synth dx 1.252 dy 0.441 px  [11844s]
+best real MAE 0.102 px -> out/driftnet_x.pt

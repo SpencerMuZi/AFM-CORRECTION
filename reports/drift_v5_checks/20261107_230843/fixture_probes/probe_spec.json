@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "seed": 20261107,
+  "samples": 6,
+  "surfaces": 2,
+  "kinds": [
+    "probe_sinusoid",
+    "probe_gaussian",
+    "probe_triangle"
+  ],
+  "source_val_manifest_sha256": "fa33b8ec1671ee1c987d05e00ac4621fa17fc7bd426701b8d94f9442f1d34edc",
+  "base_generation_sha256": "0dba3332db6ff1da00601a9e9b47388c77dd33bfa8d17723f246c9ec408eab93",
+  "generator_sha256": "ba06c2c36a2f7ff1d357ad03ea138286af072b44b922ef84961a3d59b955793e",
+  "purpose": "development validation only; never training; shares val clean surfaces",
+  "parameters": {
+    "sinusoid_cycles": [
+      1,
+      5
+    ],
+    "gaussian_center": [
+      0.25,
+      0.75
+    ],
+    "gaussian_width": [
+      0.04,
+      0.18
+    ],
+    "triangle_cycles": [
+      0.8,
+      4
+    ],
+    "max_abs_amplitude_px": [
+      3,
+      12
+    ]
+  }
+}

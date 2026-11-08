@@ -1,0 +1,122 @@
+[
+  {
+    "page": 1,
+    "stem": "00_cover"
+  },
+  {
+    "page": 2,
+    "stem": "01_model_table"
+  },
+  {
+    "page": 3,
+    "stem": "02_mae_bars"
+  },
+  {
+    "page": 4,
+    "stem": "03_family_dx"
+  },
+  {
+    "page": 5,
+    "stem": "04_family_rmse"
+  },
+  {
+    "page": 6,
+    "stem": "05_training_curves"
+  },
+  {
+    "page": 7,
+    "stem": "06_component_curves"
+  },
+  {
+    "page": 8,
+    "stem": "07_identity_summary"
+  },
+  {
+    "page": 9,
+    "stem": "08_train_metrics"
+  },
+  {
+    "page": 10,
+    "stem": "08_heldout_metrics"
+  },
+  {
+    "page": 11,
+    "stem": "09_overview_1"
+  },
+  {
+    "page": 12,
+    "stem": "09_overview_2"
+  },
+  {
+    "page": 13,
+    "stem": "case_01_normal_aperiodic_grating"
+  },
+  {
+    "page": 14,
+    "stem": "case_02_normal_curved_lines"
+  },
+  {
+    "page": 15,
+    "stem": "case_03_normal_fractal"
+  },
+  {
+    "page": 16,
+    "stem": "case_04_normal_hole_array"
+  },
+  {
+    "page": 17,
+    "stem": "case_05_normal_isolated_lines"
+  },
+  {
+    "page": 18,
+    "stem": "case_06_normal_particles"
+  },
+  {
+    "page": 19,
+    "stem": "case_07_normal_periodic_grating"
+  },
+  {
+    "page": 20,
+    "stem": "case_08_normal_steps_mesa"
+  },
+  {
+    "page": 21,
+    "stem": "case_09_normal_curved_lines"
+  },
+  {
+    "page": 22,
+    "stem": "case_10_identity_periodic_grating"
+  },
+  {
+    "page": 23,
+    "stem": "case_11_identity_steps_mesa"
+  },
+  {
+    "page": 24,
+    "stem": "case_12_identity_curved_lines"
+  },
+  {
+    "page": 25,
+    "stem": "12_all_models_case_02"
+  },
+  {
+    "page": 26,
+    "stem": "12_all_models_case_04"
+  },
+  {
+    "page": 27,
+    "stem": "12_all_models_case_12"
+  },
+  {
+    "page": 28,
+    "stem": "13_physical_case_02"
+  },
+  {
+    "page": 29,
+    "stem": "13_physical_case_08"
+  },
+  {
+    "page": 30,
+    "stem": "14_limitations"
+  }
+]

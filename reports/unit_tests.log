@@ -1,0 +1,13 @@
+test_both_encoders_backward_and_checkpoint_roundtrip (test_pipeline.NetworkTests.test_both_encoders_backward_and_checkpoint_roundtrip) ... ok
+test_evaluation_and_csv_prediction_entrypoints (test_pipeline.NetworkTests.test_evaluation_and_csv_prediction_entrypoints) ... ok
+test_numpy_torch_coordinate_agreement (test_pipeline.NetworkTests.test_numpy_torch_coordinate_agreement) ... ok
+test_online_sampling_independent_of_worker_count (test_pipeline.NetworkTests.test_online_sampling_independent_of_worker_count) ... ok
+test_all_shapes_and_independent_seed_replay (test_pipeline.SimulationTests.test_all_shapes_and_independent_seed_replay) ... ok
+test_fractional_inverse_of_ramp (test_pipeline.SimulationTests.test_fractional_inverse_of_ramp) ... ok
+test_integer_forward_inverse_and_sign (test_pipeline.SimulationTests.test_integer_forward_inverse_and_sign) ... ok
+test_slow_axis_height_is_preserved (test_pipeline.SimulationTests.test_slow_axis_height_is_preserved) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 11.796s
+
+OK

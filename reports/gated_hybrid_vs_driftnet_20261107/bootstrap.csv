@@ -1,0 +1,7 @@
+split,metric,comparison,delta,lower_95,upper_95,draws,surfaces
+test_id,dx_mae_px,gated_hybrid - DriftNet,-28.175056524341926,-33.06804487123154,-22.854026377043922,20000,32
+test_id,image_rmse_nm,gated_hybrid - DriftNet,-9.582482174388133,-11.200635311816587,-7.958274357859046,20000,32
+test_drift_ood,dx_mae_px,gated_hybrid - DriftNet,-25.09579601464793,-29.89718027911149,-20.0068995497888,20000,32
+test_drift_ood,image_rmse_nm,gated_hybrid - DriftNet,-8.885927220107988,-11.131139444140718,-6.750023525522556,20000,32
+test_zero,dx_mae_px,gated_hybrid - DriftNet,-23.86028863163665,-28.349966825329467,-19.516702448617437,20000,32
+test_zero,image_rmse_nm,gated_hybrid - DriftNet,-10.49254910228774,-12.684216055029538,-8.327034506027127,20000,32

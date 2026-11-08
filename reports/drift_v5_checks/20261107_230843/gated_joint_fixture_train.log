@@ -1,0 +1,7 @@
+{"step": 1, "loss": 4.678050518035889, "curve": 4.31250524520874, "difference": 0.4642689824104309, "image": 0.4182679057121277, "gradient": 0.4975748062133789, "identity": 0.0, "equivariance": 0.0, "lr": 0.000258262716319083, "elapsed_s": 0.9}
+{"step": 2, "loss": 4.855350494384766, "curve": 4.399618148803711, "difference": 0.8567654490470886, "image": 0.11181686818599701, "gradient": 0.049863871186971664, "identity": 0.0, "equivariance": 0.0, "lr": 0.00015749999999999998, "elapsed_s": 1.5}
+validation step=2 macro_dx_MAE=2.5579px selection_score=2.4756 best_score=2.4756
+{"step": 3, "loss": 1.6780815124511719, "curve": 1.508216142654419, "difference": 0.22254310548305511, "image": 0.17830096185207367, "gradient": 0.2293367236852646, "identity": 0.0, "equivariance": 0.0, "lr": 5.673728368091698e-05, "elapsed_s": 3.9}
+{"step": 4, "loss": 4.105219841003418, "curve": 3.7124505043029785, "difference": 0.5455492734909058, "image": 0.3805621862411499, "gradient": 0.4386380910873413, "identity": 0.00018525704217609018, "equivariance": 0.0, "lr": 1.4999999999999999e-05, "elapsed_s": 5.5}
+validation step=4 macro_dx_MAE=2.5555px selection_score=2.4725 best_score=2.4725
+Finished. Best checkpoint: /home/lichongkai/AFM_DriftCorrection_Exp1/reports/drift_v5_checks/20261107_230843/fixture_runs/gated_joint_seed20261104/best.pt

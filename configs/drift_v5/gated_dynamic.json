@@ -1,0 +1,60 @@
+{
+  "seed": 20261104,
+  "steps": 20000,
+  "batch_size": 8,
+  "learning_rate": 0.0003,
+  "weight_decay": 0.0001,
+  "workers": 2,
+  "eval_every": 500,
+  "log_every": 50,
+  "source": "online",
+  "device": "cuda",
+  "amp": true,
+  "model": {
+    "channels": 24,
+    "head_channels": 64,
+    "search_radius": 8,
+    "encoder": "context",
+    "matching": "gated",
+    "correlation_normalization": "row",
+    "architecture": "gated_v5",
+    "gate_mode": "dynamic"
+  },
+  "loss": {
+    "difference": 0.5,
+    "image": 0.2,
+    "gradient": 0.1
+  },
+  "selection": {
+    "identity_weight": 0.1,
+    "drift_probe": {
+      "root": "data/drift_validation_v4",
+      "weight": 0.5
+    },
+    "guards": {
+      "id_mae_max": 1.6500844631879588,
+      "id_rmse_max": 2.3068077222746792,
+      "probe_mae_max": 4.492054430770221,
+      "probe_rmse_max": 5.323918250278802,
+      "identity_mae_max": 0.3376810222750646
+    },
+    "anchor": {
+      "description": "Frozen v4 gated_hybrid val-only anchor; 0.5% numerical tolerance, not a test threshold",
+      "relative_tolerance": 0.005,
+      "original_values": {
+        "id_mae_max": 1.641875087749213,
+        "id_rmse_max": 2.29533106693998,
+        "probe_mae_max": 4.469705901263902,
+        "probe_rmse_max": 5.297431094804779,
+        "identity_mae_max": 0.336001017189119
+      },
+      "files_sha256": {
+        "runs/drift_v4/gated_hybrid_seed20261104/best.pt": "1713515e2eb5ae2bb3df3afd0016ecbebc769012762a4c786e5c52d9d9e2d6c5",
+        "runs/drift_v4/gated_hybrid_seed20261104/validation_step_020000.json": "aeada8baa45f97c97d977d3bf6676a22e56dc8e0e34f8cb20d9af60761325aba",
+        "data/manifests/val.jsonl": "fc6ba3f84edca61efa678582349caf362d9de25b144e2c442bedca619b54a1a4",
+        "data/generation_config.json": "df82fc70bd3595308a6f88897579aae7f7863b5a24e8f8b670b381c2a0a191d0",
+        "afm_exp/model.py": "7dd91e06152e53a7140c3b5bd55fbe14135fa647dc51c803128679270b136aca"
+      }
+    }
+  }
+}

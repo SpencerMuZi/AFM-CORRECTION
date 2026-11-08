@@ -1,0 +1,2 @@
+{"id": "val_periodic_grating", "family": "periodic_grating", "surface_id": "val_periodic_grating", "npz": "val_periodic_grating.npz", "drift_kind": "creep_shear_wander"}
+{"id": "val_fractal", "family": "fractal", "surface_id": "val_fractal", "npz": "val_fractal.npz", "drift_kind": "creep_shear_wander"}

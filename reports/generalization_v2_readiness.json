@@ -1,0 +1,76 @@
+{
+  "checked_at": "2026-11-05T20:32:36.989331+08:00",
+  "new_training_experiments_started": false,
+  "new_experiment_optimizer_updates": 0,
+  "qwen_experiments_started": false,
+  "qwen_weights_downloaded": false,
+  "tests": {
+    "passed": 25,
+    "failed": 0,
+    "log": "reports/generalization_v2_tests.log"
+  },
+  "cuda_amp_preflight": {
+    "passed": true,
+    "operation": "forward/backward only; zero optimizer updates; no trained weights",
+    "device": "cuda",
+    "torch": "2.11.0+cu128",
+    "amp": true,
+    "shape": [
+      2,
+      1,
+      180,
+      384
+    ],
+    "parameter_count": 341907,
+    "loss": 8.11734390258789,
+    "loss_parts": {
+      "curve": 7.980574131011963,
+      "difference": 0.22180737555027008,
+      "image": 0.10813646018505096,
+      "gradient": 0.042389385402202606,
+      "identity": 0.0,
+      "equivariance": 0.0
+    },
+    "source": "online",
+    "model": {
+      "channels": 24,
+      "head_channels": 64,
+      "search_radius": 8,
+      "encoder": "context",
+      "matching": "hybrid"
+    },
+    "data_fingerprint": "c8b91740602c9b7c721801d90d24306bcb63d82c5403d828d4c44c6147e27c79"
+  },
+  "original_checkpoint_strict_load_passed": true,
+  "source_sha256": {
+    "train.py": "c43426a85be2a453a84ab688fb04bcf243dcebf2485fc438c912d2bdc0646368",
+    "run_ablations.py": "af0c718eec3c45b1c2eda1d4ee16d31b014750781d64f55be484b447e3e45420",
+    "summarize_ablations.py": "68aaaf5f7cba045642ae4a1ef26495d9e0fc7857a42db0a3c7cbbc4e039813ab",
+    "afm_exp/__init__.py": "eed6f4d2063d00f379d39ade8eb3afe047aedb0aaf9f342fb52f097c4d9aa738",
+    "afm_exp/augmentation.py": "22bb60643897972c12b777f93ddb48f3cf206be8b695418763de0af3b9eba2c5",
+    "afm_exp/dataset.py": "f91bb29106ed6d7a75d72c0a236156d4eaf8eb0cc58c68bdfb9fe73b0a40a981",
+    "afm_exp/model.py": "e9b56a5c7318c9da363daa6d97d9a900fb669347c69de9ee3062fd5a5dec81d6",
+    "afm_exp/objectives.py": "7c440858e05150f641f4d9aacfd1e8ae2a548519f7bbdbb4369ed4ec2f490b05",
+    "afm_exp/synthesis.py": "84c06e396c56949de390561247ed8bc9e1658123e4ea0af617cfac5eced42b71",
+    "afm_exp/visualize.py": "8d0372dd7e9dfa90981b924a1587a3610421de6ecb8adce736c7263e7debc6c5",
+    "configs/generalization/aug.json": "75e0993e012530ae3a0ca11b1cfcc548c51885ca862f2e2d1c26576e7fe8d1ff",
+    "configs/generalization/baseline.json": "3d45b11747a749bf76c4ed4984e65c3a9b1e176de8a214a61cbedb2b27671919",
+    "configs/generalization/combined.json": "f2eecff50add9cc2e47a476b3cde0f060608829395d279a89cc4fde228dea351",
+    "configs/generalization/matching.json": "a5c33dbef3e1ead3f371dbaec2034c2ff24971cda617350195035ff22c81350b",
+    "configs/generalization/regularized.json": "15c2741af95edd35db907e89686a5159635fc6684b04b4c1dd7c2fcd9a3bcbc6"
+  },
+  "run_command": "python run_ablations.py --gpus 0 1",
+  "planned_variants": [
+    "baseline",
+    "aug",
+    "matching",
+    "regularized",
+    "combined"
+  ],
+  "steps_per_variant": 20000,
+  "full_batch8_new_variants_training_not_benchmarked": true,
+  "default_jobs_per_gpu": 3,
+  "scheduler_validation_at": "2026-11-05T20:44:32.925615+08:00",
+  "resume_fix_validated_at": "2026-11-05T20:55:59.772048+08:00",
+  "resume_policy": "Resume last.pt or best.pt; archive checkpointless interrupted runs before restarting; archive partial evaluation before retrying."
+}

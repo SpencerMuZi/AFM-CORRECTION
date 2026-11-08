@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "operation": "forward/backward only; zero optimizer updates; no trained weights",
+  "device": "cpu",
+  "torch": "2.15.0",
+  "amp": false,
+  "shape": [
+    2,
+    1,
+    180,
+    384
+  ],
+  "parameter_count": 292947,
+  "loss": 16.008827209472656,
+  "loss_parts": {
+    "curve": 15.738703727722168,
+    "difference": 0.29894256591796875,
+    "image": 0.5456334352493286,
+    "gradient": 0.11525090783834457
+  },
+  "source": "online",
+  "model": {
+    "channels": 24,
+    "head_channels": 64,
+    "search_radius": 8,
+    "encoder": "context"
+  },
+  "data_fingerprint": "c8b91740602c9b7c721801d90d24306bcb63d82c5403d828d4c44c6147e27c79"
+}

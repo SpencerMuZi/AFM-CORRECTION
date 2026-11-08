@@ -1,0 +1,2 @@
+# Preserve generated CSV bytes and accept their original CRLF endings.
+*.csv -text whitespace=cr-at-eol

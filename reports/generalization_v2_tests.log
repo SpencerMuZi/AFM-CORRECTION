@@ -1,0 +1,32 @@
+test_all_ablation_configs_backward_without_optimizer_updates (test_generalization.GeneralizationTests.test_all_ablation_configs_backward_without_optimizer_updates) ... ok
+test_augmented_forward_labels_and_resume_are_consistent (test_generalization.GeneralizationTests.test_augmented_forward_labels_and_resume_are_consistent) ... /home/lichongkai/miniforge3/envs/afm-exp1/lib/python3.12/multiprocessing/popen_fork.py:66: DeprecationWarning: This process (pid=672290) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  self.pid = os.fork()
+ok
+test_checkpointless_resume_preserves_files_and_restarts (test_generalization.GeneralizationTests.test_checkpointless_resume_preserves_files_and_restarts) ... ok
+test_completed_evaluation_does_not_restart_even_without_weights (test_generalization.GeneralizationTests.test_completed_evaluation_does_not_restart_even_without_weights) ... ok
+test_config_mismatch_remains_an_error_without_mutating_outputs (test_generalization.GeneralizationTests.test_config_mismatch_remains_an_error_without_mutating_outputs) ... ok
+test_failed_training_is_not_evaluated_and_other_jobs_continue (test_generalization.GeneralizationTests.test_failed_training_is_not_evaluated_and_other_jobs_continue) ... ok
+test_hybrid_backward_roundtrip_and_no_height_repainting (test_generalization.GeneralizationTests.test_hybrid_backward_roundtrip_and_no_height_repainting) ... ok
+test_identity_validation_uses_val_clean_not_test_data (test_generalization.GeneralizationTests.test_identity_validation_uses_val_clean_not_test_data) ... ok
+test_invalid_gpu_concurrency_is_rejected_before_writes (test_generalization.GeneralizationTests.test_invalid_gpu_concurrency_is_rejected_before_writes) ... ok
+test_launcher_dry_run_has_no_side_effects (test_generalization.GeneralizationTests.test_launcher_dry_run_has_no_side_effects) ... ok
+test_legacy_state_dict_and_config_remain_compatible (test_generalization.GeneralizationTests.test_legacy_state_dict_and_config_remain_compatible) ... ok
+test_ncc_peak_sign_and_contrast_invariance (test_generalization.GeneralizationTests.test_ncc_peak_sign_and_contrast_invariance) ... ok
+test_parallel_launcher_queues_and_evaluates_on_same_gpu (test_generalization.GeneralizationTests.test_parallel_launcher_queues_and_evaluates_on_same_gpu) ... ok
+test_partial_evaluation_is_archived_without_moving_checkpoint (test_generalization.GeneralizationTests.test_partial_evaluation_is_archived_without_moving_checkpoint) ... ok
+test_result_comparison_reports_zero_drift_harm (test_generalization.GeneralizationTests.test_result_comparison_reports_zero_drift_harm) ... ok
+test_resume_prefers_last_checkpoint_and_falls_back_to_best (test_generalization.GeneralizationTests.test_resume_prefers_last_checkpoint_and_falls_back_to_best) ... ok
+test_three_tasks_per_gpu_use_six_distinct_progress_slots_and_queue (test_generalization.GeneralizationTests.test_three_tasks_per_gpu_use_six_distinct_progress_slots_and_queue) ... ok
+test_both_encoders_backward_and_checkpoint_roundtrip (test_pipeline.NetworkTests.test_both_encoders_backward_and_checkpoint_roundtrip) ... ok
+test_evaluation_and_csv_prediction_entrypoints (test_pipeline.NetworkTests.test_evaluation_and_csv_prediction_entrypoints) ... ok
+test_numpy_torch_coordinate_agreement (test_pipeline.NetworkTests.test_numpy_torch_coordinate_agreement) ... ok
+test_online_sampling_independent_of_worker_count (test_pipeline.NetworkTests.test_online_sampling_independent_of_worker_count) ... ok
+test_all_shapes_and_independent_seed_replay (test_pipeline.SimulationTests.test_all_shapes_and_independent_seed_replay) ... ok
+test_fractional_inverse_of_ramp (test_pipeline.SimulationTests.test_fractional_inverse_of_ramp) ... ok
+test_integer_forward_inverse_and_sign (test_pipeline.SimulationTests.test_integer_forward_inverse_and_sign) ... ok
+test_slow_axis_height_is_preserved (test_pipeline.SimulationTests.test_slow_axis_height_is_preserved) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 10.168s
+
+OK

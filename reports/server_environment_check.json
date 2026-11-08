@@ -1,0 +1,51 @@
+{
+  "checked_at": "2026-11-05T16:45:50.470589+08:00",
+  "training_started": false,
+  "optimizer_updates": 0,
+  "python_executable": "/usr/bin/python3",
+  "python_version": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+  "dependencies_available": {
+    "numpy": false,
+    "PIL": false,
+    "torch": false,
+    "pip": false
+  },
+  "gpu_device_nodes": [],
+  "nvidia_smi_result": "Failed to communicate with NVIDIA driver in current execution session.",
+  "package_network_result": "curl: (6) Could not resolve host: pypi.org",
+  "training_attempt_result": "python3 train.py --output runs/context_multishape: ModuleNotFoundError: No module named 'numpy'",
+  "manifest_sample_counts": {
+    "test_drift_ood": 64,
+    "test_id": 64,
+    "test_shape_ood": 72,
+    "test_zero": 44,
+    "train": 256,
+    "val": 64
+  },
+  "missing_npz_paths": [],
+  "intended_training": {
+    "seed": 20261104,
+    "steps": 20000,
+    "batch_size": 8,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.0001,
+    "workers": 4,
+    "eval_every": 500,
+    "log_every": 50,
+    "source": "online",
+    "device": "cuda",
+    "amp": true,
+    "model": {
+      "channels": 24,
+      "head_channels": 64,
+      "search_radius": 8,
+      "encoder": "context"
+    },
+    "loss": {
+      "difference": 0.5,
+      "image": 0.2,
+      "gradient": 0.1
+    }
+  },
+  "launcher": "run_training.sh"
+}

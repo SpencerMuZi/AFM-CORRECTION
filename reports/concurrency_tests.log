@@ -1,0 +1,7 @@
+test_launcher_dry_run_has_no_side_effects (test_generalization.GeneralizationTests.test_launcher_dry_run_has_no_side_effects) ... ok
+test_parallel_launcher_queues_and_evaluates_on_same_gpu (test_generalization.GeneralizationTests.test_parallel_launcher_queues_and_evaluates_on_same_gpu) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.092s
+
+OK

@@ -1,0 +1,114 @@
+[
+  {
+    "id": "test_zero__periodic_grating__0000__d00",
+    "family": "periodic_grating",
+    "angle_deg": -8.331625587258541,
+    "predicted_shear_across_scan_px": 144.1361251307675,
+    "apparent_structure_shear_px": 144.17804256897733
+  },
+  {
+    "id": "test_zero__periodic_grating__0001__d00",
+    "family": "periodic_grating",
+    "angle_deg": -17.888515574322597,
+    "predicted_shear_across_scan_px": 205.68965594548985,
+    "apparent_structure_shear_px": 317.76692909748516
+  },
+  {
+    "id": "test_zero__periodic_grating__0002__d00",
+    "family": "periodic_grating",
+    "angle_deg": 7.531316921858904,
+    "predicted_shear_across_scan_px": -130.36667479476435,
+    "apparent_structure_shear_px": -130.15936143120373
+  },
+  {
+    "id": "test_zero__periodic_grating__0003__d00",
+    "family": "periodic_grating",
+    "angle_deg": 17.240072522593763,
+    "predicted_shear_across_scan_px": -184.0545716496901,
+    "apparent_structure_shear_px": -305.5083573860788
+  },
+  {
+    "id": "test_zero__aperiodic_grating__0000__d00",
+    "family": "aperiodic_grating",
+    "angle_deg": 1.349399793505298,
+    "predicted_shear_across_scan_px": -22.648110027427393,
+    "apparent_structure_shear_px": -23.190709449930495
+  },
+  {
+    "id": "test_zero__aperiodic_grating__0001__d00",
+    "family": "aperiodic_grating",
+    "angle_deg": -9.777912373233498,
+    "predicted_shear_across_scan_px": 169.36716383280677,
+    "apparent_structure_shear_px": 169.6618539183642
+  },
+  {
+    "id": "test_zero__aperiodic_grating__0002__d00",
+    "family": "aperiodic_grating",
+    "angle_deg": -1.6476563528814956,
+    "predicted_shear_across_scan_px": 28.31954875576342,
+    "apparent_structure_shear_px": 28.31910110859387
+  },
+  {
+    "id": "test_zero__aperiodic_grating__0003__d00",
+    "family": "aperiodic_grating",
+    "angle_deg": 6.856444849311991,
+    "predicted_shear_across_scan_px": -118.48487355010944,
+    "apparent_structure_shear_px": -118.37830268065112
+  },
+  {
+    "id": "test_zero__isolated_lines__0000__d00",
+    "family": "isolated_lines",
+    "angle_deg": 59.34168045711195,
+    "predicted_shear_across_scan_px": -48.345715036225364,
+    "apparent_structure_shear_px": -1660.837991780341
+  },
+  {
+    "id": "test_zero__isolated_lines__0001__d00",
+    "family": "isolated_lines",
+    "angle_deg": -3.4422957296261467,
+    "predicted_shear_across_scan_px": 59.17376111875362,
+    "apparent_structure_shear_px": 59.21943235976476
+  },
+  {
+    "id": "test_zero__isolated_lines__0002__d00",
+    "family": "isolated_lines",
+    "angle_deg": -58.42400005455474,
+    "predicted_shear_across_scan_px": 151.90281063500467,
+    "apparent_structure_shear_px": 1601.7849206892745
+  },
+  {
+    "id": "test_zero__isolated_lines__0003__d00",
+    "family": "isolated_lines",
+    "angle_deg": -8.626675887684955,
+    "predicted_shear_across_scan_px": 149.16687814333162,
+    "apparent_structure_shear_px": 149.36050878680743
+  },
+  {
+    "id": "test_zero__steps_mesa__0000__d00",
+    "family": "steps_mesa",
+    "angle_deg": -70.39498182898339,
+    "predicted_shear_across_scan_px": 62.06657825245163,
+    "apparent_structure_shear_px": 2764.0311280375126
+  },
+  {
+    "id": "test_zero__steps_mesa__0001__d00",
+    "family": "steps_mesa",
+    "angle_deg": 14.70780630557439,
+    "predicted_shear_across_scan_px": -186.27184583864155,
+    "apparent_structure_shear_px": -258.42211082604007
+  },
+  {
+    "id": "test_zero__steps_mesa__0002__d00",
+    "family": "steps_mesa",
+    "angle_deg": -6.927193593856982,
+    "predicted_shear_across_scan_px": 119.63317361009712,
+    "apparent_structure_shear_px": 119.61172178023399
+  },
+  {
+    "id": "test_zero__steps_mesa__0003__d00",
+    "family": "steps_mesa",
+    "angle_deg": 5.88557016689752,
+    "predicted_shear_across_scan_px": -100.0624716466303,
+    "apparent_structure_shear_px": -101.4875924322678
+  }
+]

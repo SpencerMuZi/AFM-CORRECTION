@@ -1,0 +1,21 @@
+{
+  "unit_tests": {
+    "run": 50,
+    "skipped": 1,
+    "failed": 0,
+    "status": "passed",
+    "command": "OMP_NUM_THREADS=4 MKL_NUM_THREADS=4 python -B -m unittest discover -s tests"
+  },
+  "launcher_dry_run": {
+    "tasks": 36,
+    "gpus": 2,
+    "jobs_per_gpu": 3,
+    "status": "passed"
+  },
+  "scope_scan": "No other-project paths, code, checkpoints or cross-project reporting outputs",
+  "source_changes_in_export": [
+    "README branch navigation",
+    ".gitignore upload exclusions",
+    "make_correction_comparisons.py whitespace-only cleanup (AST unchanged)"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "seed": 20261104,
+  "steps": 20000,
+  "batch_size": 8,
+  "learning_rate": 0.0003,
+  "weight_decay": 0.0001,
+  "workers": 2,
+  "eval_every": 500,
+  "log_every": 50,
+  "source": "online",
+  "device": "cuda",
+  "amp": true,
+  "model": {
+    "channels": 24,
+    "head_channels": 64,
+    "search_radius": 8,
+    "encoder": "context",
+    "correlation_normalization": "row"
+  },
+  "loss": {
+    "difference": 0.5,
+    "image": 0.2,
+    "gradient": 0.1
+  },
+  "selection": {
+    "identity_weight": 0.1,
+    "drift_probe": {
+      "root": "data/drift_validation_v4",
+      "weight": 0.5
+    }
+  }
+}

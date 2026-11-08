@@ -1,0 +1,35 @@
+{
+  "seed": 20261104,
+  "steps": 4,
+  "batch_size": 2,
+  "learning_rate": 0.0003,
+  "weight_decay": 0.0001,
+  "workers": 0,
+  "eval_every": 2,
+  "log_every": 1,
+  "source": "online",
+  "device": "cpu",
+  "amp": true,
+  "model": {
+    "architecture": "driftnet"
+  },
+  "loss": {
+    "difference": 0.5,
+    "image": 0.2,
+    "gradient": 0.1
+  },
+  "selection": {
+    "identity_weight": 0.1,
+    "drift_probe": {
+      "root": "/home/lichongkai/AFM_DriftCorrection_Exp1/reports/drift_v5_checks/20261107_230843/fixture_probes",
+      "weight": 0.5
+    },
+    "guards": {
+      "id_mae_max": 1.6500844631879588,
+      "id_rmse_max": 2.3068077222746792,
+      "probe_mae_max": 4.492054430770221,
+      "probe_rmse_max": 5.323918250278802,
+      "identity_mae_max": 0.3376810222750646
+    }
+  }
+}

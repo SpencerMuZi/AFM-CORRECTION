@@ -1,0 +1,99 @@
+{
+  "variants": [
+    "driftnet_matched",
+    "gated_control",
+    "gated_fixed10",
+    "gated_dynamic",
+    "gated_overlap",
+    "gated_context",
+    "gated_attention",
+    "gated_dualscale",
+    "gated_dynamic_context",
+    "gated_dynamic_overlap",
+    "gated_identity",
+    "gated_joint"
+  ],
+  "seeds": [
+    20261104,
+    20261105,
+    20261106
+  ],
+  "training_runs": 36,
+  "gpus": [
+    0,
+    1
+  ],
+  "jobs_per_gpu": 3,
+  "references": {
+    "driftnet_frozen": {
+      "checkpoint": "reports/drift_v5_setup/frozen_checkpoints/driftnet_frozen.pt",
+      "source_checkpoint": "DriftNet/out/driftnet_x.pt",
+      "source_sha256": "86221a278b8fb23cd4d3c478258aedb7f461e81c1d2e22c87edb25ed1d69ab6c"
+    },
+    "gated_v4_frozen": {
+      "checkpoint": "reports/drift_v5_setup/frozen_checkpoints/gated_v4_frozen.pt",
+      "source_checkpoint": "runs/drift_v4/gated_hybrid_seed20261104/best.pt",
+      "source_sha256": "1713515e2eb5ae2bb3df3afd0016ecbebc769012762a4c786e5c52d9d9e2d6c5"
+    }
+  },
+  "selection": {
+    "identity_weight": 0.1,
+    "drift_probe": {
+      "root": "data/drift_validation_v4",
+      "weight": 0.5
+    },
+    "guards": {
+      "id_mae_max": 1.6500844631879588,
+      "id_rmse_max": 2.3068077222746792,
+      "probe_mae_max": 4.492054430770221,
+      "probe_rmse_max": 5.323918250278802,
+      "identity_mae_max": 0.3376810222750646
+    },
+    "anchor": {
+      "description": "Frozen v4 gated_hybrid val-only anchor; 0.5% numerical tolerance, not a test threshold",
+      "relative_tolerance": 0.005,
+      "original_values": {
+        "id_mae_max": 1.641875087749213,
+        "id_rmse_max": 2.29533106693998,
+        "probe_mae_max": 4.469705901263902,
+        "probe_rmse_max": 5.297431094804779,
+        "identity_mae_max": 0.336001017189119
+      },
+      "files_sha256": {
+        "runs/drift_v4/gated_hybrid_seed20261104/best.pt": "1713515e2eb5ae2bb3df3afd0016ecbebc769012762a4c786e5c52d9d9e2d6c5",
+        "runs/drift_v4/gated_hybrid_seed20261104/validation_step_020000.json": "aeada8baa45f97c97d977d3bf6676a22e56dc8e0e34f8cb20d9af60761325aba",
+        "data/manifests/val.jsonl": "fc6ba3f84edca61efa678582349caf362d9de25b144e2c442bedca619b54a1a4",
+        "data/generation_config.json": "df82fc70bd3595308a6f88897579aae7f7863b5a24e8f8b670b381c2a0a191d0",
+        "afm_exp/model.py": "7dd91e06152e53a7140c3b5bd55fbe14135fa647dc51c803128679270b136aca"
+      }
+    }
+  },
+  "operation": "Preparation only; no optimizer updates or test-data access"
+}
+Load-check output: /home/lichongkai/AFM_DriftCorrection_Exp1/reports/generalization_v5_gpu_load/20261107_233954
+{"initial_gpu_state": [{"gpu": "0", "name": "NVIDIA GeForce RTX 4090", "total_mib": 24564, "used_mib": 5478, "utilization_pct": 100}, {"gpu": "1", "name": "NVIDIA GeForce RTX 4090", "total_mib": 24564, "used_mib": 3343, "utilization_pct": 85}]}
+GPU 0, slot 0: driftnet_matched
+GPU 1, slot 1: gated_control
+GPU 0, slot 2: gated_fixed10
+GPU 1, slot 3: gated_dynamic
+GPU 0, slot 4: gated_overlap
+GPU 1, slot 5: gated_context
+{"variant": "gated_control", "gpu": "1", "batch_size": 8, "workers": 2, "amp": true, "steps": 30, "pid": 1229187, "gpu_name": "NVIDIA GeForce RTX 4090", "passed": true, "train_and_validation_s": 25.81173553899862, "training_peak_allocated_mib": 2140.8798828125, "training_peak_reserved_mib": 2818.0, "effective_optimizer_updates": 29, "amp_skipped_updates": 1, "final_selection_score": 4.741078418293588, "training_seconds_per_step_after_step5": 0.4159999999999999, "evaluation_s": 4.510174482129514, "evaluation_peak_allocated_mib": 594.19189453125, "evaluation_peak_reserved_mib": 2818.0, "wall_s": 30.36880315002054, "exit_code": 0}
+GPU 1, slot 1: gated_attention
+{"variant": "gated_dynamic", "gpu": "1", "batch_size": 8, "workers": 2, "amp": true, "steps": 30, "pid": 1229189, "gpu_name": "NVIDIA GeForce RTX 4090", "passed": true, "train_and_validation_s": 26.269740156130865, "training_peak_allocated_mib": 2147.162109375, "training_peak_reserved_mib": 2830.0, "effective_optimizer_updates": 29, "amp_skipped_updates": 1, "final_selection_score": 4.741056975510891, "training_seconds_per_step_after_step5": 0.4040000000000001, "evaluation_s": 4.725776754086837, "evaluation_peak_allocated_mib": 594.2734375, "evaluation_peak_reserved_mib": 2830.0, "wall_s": 31.027219858020544, "exit_code": 0}
+GPU 1, slot 3: gated_dualscale
+{"variant": "gated_context", "gpu": "1", "batch_size": 8, "workers": 2, "amp": true, "steps": 30, "pid": 1229191, "gpu_name": "NVIDIA GeForce RTX 4090", "passed": true, "train_and_validation_s": 25.592004648875445, "training_peak_allocated_mib": 2141.32958984375, "training_peak_reserved_mib": 2820.0, "effective_optimizer_updates": 30, "amp_skipped_updates": 0, "final_selection_score": 4.7456569730836, "training_seconds_per_step_after_step5": 0.408, "evaluation_s": 4.8447949609253556, "evaluation_peak_allocated_mib": 594.03662109375, "evaluation_peak_reserved_mib": 2820.0, "wall_s": 30.48344414192252, "exit_code": 0}
+GPU 1, slot 5: gated_dynamic_context
+{"variant": "gated_fixed10", "gpu": "0", "batch_size": 8, "workers": 2, "amp": true, "steps": 30, "pid": 1229188, "gpu_name": "NVIDIA GeForce RTX 4090", "passed": true, "train_and_validation_s": 36.95211945800111, "training_peak_allocated_mib": 2139.19384765625, "training_peak_reserved_mib": 2818.0, "effective_optimizer_updates": 29, "amp_skipped_updates": 1, "final_selection_score": 4.7410773269666855, "training_seconds_per_step_after_step5": 0.49199999999999994, "evaluation_s": 7.839004802983254, "evaluation_peak_allocated_mib": 593.626953125, "evaluation_peak_reserved_mib": 2818.0, "wall_s": 44.82342813187279, "exit_code": 0}
+GPU 0, slot 2: gated_dynamic_overlap
+{"variant": "driftnet_matched", "gpu": "0", "batch_size": 8, "workers": 2, "amp": true, "steps": 30, "pid": 1229186, "gpu_name": "NVIDIA GeForce RTX 4090", "passed": true, "train_and_validation_s": 36.10859459894709, "training_peak_allocated_mib": 1662.474609375, "training_peak_reserved_mib": 2138.0, "effective_optimizer_updates": 30, "amp_skipped_updates": 0, "final_selection_score": 4.7469473796164, "training_seconds_per_step_after_step5": 0.392, "evaluation_s": 7.8885451999958605, "evaluation_peak_allocated_mib": 576.94580078125, "evaluation_peak_reserved_mib": 2138.0, "wall_s": 44.05536272586323, "exit_code": 0}
+GPU 0, slot 0: gated_identity
+{"variant": "gated_overlap", "gpu": "0", "batch_size": 8, "workers": 2, "amp": true, "steps": 30, "pid": 1229190, "gpu_name": "NVIDIA GeForce RTX 4090", "passed": true, "train_and_validation_s": 39.227101993979886, "training_peak_allocated_mib": 2300.54052734375, "training_peak_reserved_mib": 3518.0, "effective_optimizer_updates": 30, "amp_skipped_updates": 0, "final_selection_score": 4.742228775070742, "training_seconds_per_step_after_step5": 0.6759999999999999, "evaluation_s": 6.866221097996458, "evaluation_peak_allocated_mib": 688.53955078125, "evaluation_peak_reserved_mib": 3518.0, "wall_s": 46.113001871155575, "exit_code": 0}
+GPU 0, slot 4: gated_joint
+{"variant": "gated_attention", "gpu": "1", "batch_size": 8, "workers": 2, "amp": true, "steps": 30, "pid": 1229695, "gpu_name": "NVIDIA GeForce RTX 4090", "passed": true, "train_and_validation_s": 26.928028528112918, "training_peak_allocated_mib": 2160.296875, "training_peak_reserved_mib": 2822.0, "effective_optimizer_updates": 29, "amp_skipped_updates": 1, "final_selection_score": 4.733656983244717, "training_seconds_per_step_after_step5": 0.368, "evaluation_s": 4.777550511993468, "evaluation_peak_allocated_mib": 611.177734375, "evaluation_peak_reserved_mib": 2822.0, "wall_s": 31.73224352602847, "exit_code": 0}
+{"variant": "gated_dynamic_context", "gpu": "1", "batch_size": 8, "workers": 2, "amp": true, "steps": 30, "pid": 1229717, "gpu_name": "NVIDIA GeForce RTX 4090", "passed": true, "train_and_validation_s": 25.81915963604115, "training_peak_allocated_mib": 2147.61181640625, "training_peak_reserved_mib": 2830.0, "effective_optimizer_updates": 30, "amp_skipped_updates": 0, "final_selection_score": 4.74489295232001, "training_seconds_per_step_after_step5": 0.38799999999999996, "evaluation_s": 4.935521260136738, "evaluation_peak_allocated_mib": 594.6787109375, "evaluation_peak_reserved_mib": 2830.0, "wall_s": 30.79030869109556, "exit_code": 0}
+{"variant": "gated_dualscale", "gpu": "1", "batch_size": 8, "workers": 2, "amp": true, "steps": 30, "pid": 1229708, "gpu_name": "NVIDIA GeForce RTX 4090", "passed": true, "train_and_validation_s": 29.292030580108985, "training_peak_allocated_mib": 2597.62548828125, "training_peak_reserved_mib": 3634.0, "effective_optimizer_updates": 30, "amp_skipped_updates": 0, "final_selection_score": 4.744636159620855, "training_seconds_per_step_after_step5": 0.468, "evaluation_s": 4.415351715870202, "evaluation_peak_allocated_mib": 594.37744140625, "evaluation_peak_reserved_mib": 3634.0, "wall_s": 33.744666478130966, "exit_code": 0}
+{"variant": "gated_identity", "gpu": "0", "batch_size": 8, "workers": 2, "amp": true, "steps": 30, "pid": 1229881, "gpu_name": "NVIDIA GeForce RTX 4090", "passed": true, "train_and_validation_s": 39.987248704070225, "training_peak_allocated_mib": 3667.37451171875, "training_peak_reserved_mib": 4706.0, "effective_optimizer_updates": 29, "amp_skipped_updates": 1, "final_selection_score": 4.741091898719341, "training_seconds_per_step_after_step5": 0.62, "evaluation_s": 8.264632269972935, "evaluation_peak_allocated_mib": 594.19189453125, "evaluation_peak_reserved_mib": 4706.0, "wall_s": 48.305737728020176, "exit_code": 0}
+{"variant": "gated_joint", "gpu": "0", "batch_size": 8, "workers": 2, "amp": true, "steps": 30, "pid": 1229894, "gpu_name": "NVIDIA GeForce RTX 4090", "passed": true, "train_and_validation_s": 41.323213739087805, "training_peak_allocated_mib": 3933.6357421875, "training_peak_reserved_mib": 4406.0, "effective_optimizer_updates": 30, "amp_skipped_updates": 0, "final_selection_score": 4.746121166283257, "training_seconds_per_step_after_step5": 0.8080000000000002, "evaluation_s": 7.1854786039330065, "evaluation_peak_allocated_mib": 689.5869140625, "evaluation_peak_reserved_mib": 4406.0, "wall_s": 48.53519524913281, "exit_code": 0}
+{"variant": "gated_dynamic_overlap", "gpu": "0", "batch_size": 8, "workers": 2, "amp": true, "steps": 30, "pid": 1229877, "gpu_name": "NVIDIA GeForce RTX 4090", "passed": true, "train_and_validation_s": 41.47402006806806, "training_peak_allocated_mib": 2306.82275390625, "training_peak_reserved_mib": 3530.0, "effective_optimizer_updates": 30, "amp_skipped_updates": 0, "final_selection_score": 4.742205736740927, "training_seconds_per_step_after_step5": 0.772, "evaluation_s": 9.195440707029775, "evaluation_peak_allocated_mib": 689.181640625, "evaluation_peak_reserved_mib": 3530.0, "wall_s": 50.729323375970125, "exit_code": 0}
+{"passed": true, "admission_policy": {"require_idle": false, "min_free_mib": 14336}, "steps_per_run": 30, "batch_size": 8, "workers_per_run": 2, "jobs_per_gpu": 3, "wall_s": 109.30935388687067, "initial_gpu_state": [{"gpu": "0", "name": "NVIDIA GeForce RTX 4090", "total_mib": 24564, "used_mib": 5478, "utilization_pct": 100}, {"gpu": "1", "name": "NVIDIA GeForce RTX 4090", "total_mib": 24564, "used_mib": 3343, "utilization_pct": 85}], "gpu_observations": {"0": {"peak_used_mib": 19570, "max_active_jobs": 3, "peak_utilization_pct": 100}, "1": {"peak_used_mib": 14095, "max_active_jobs": 3, "peak_utilization_pct": 100}}, "purpose": "Short load check only; checkpoints are not formal experiment results"}

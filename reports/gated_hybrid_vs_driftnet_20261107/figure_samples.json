@@ -1,0 +1,27 @@
+[
+  {
+    "split": "test_drift_ood",
+    "sample_id": "test_drift_ood__aperiodic_grating__0003__d00",
+    "reason": "jump: median paired MAE difference"
+  },
+  {
+    "split": "test_drift_ood",
+    "sample_id": "test_drift_ood__isolated_lines__0002__d01",
+    "reason": "chirp: median paired MAE difference"
+  },
+  {
+    "split": "test_drift_ood",
+    "sample_id": "test_drift_ood__aperiodic_grating__0003__d01",
+    "reason": "piecewise: median paired MAE difference"
+  },
+  {
+    "split": "test_drift_ood",
+    "sample_id": "test_drift_ood__steps_mesa__0003__d01",
+    "reason": "OOD: largest candidate MAE regression"
+  },
+  {
+    "split": "test_zero",
+    "sample_id": "test_zero__fractal__0000__d00",
+    "reason": "Zero: largest candidate height disturbance"
+  }
+]

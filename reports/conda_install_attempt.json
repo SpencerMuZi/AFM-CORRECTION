@@ -1,0 +1,16 @@
+{
+  "checked_at": "2026-11-05T16:53:43.548553+08:00",
+  "installed": false,
+  "requested_scope": "user account",
+  "conda_prefix": "/home/lichongkai/miniforge3",
+  "environment_prefix": "/home/lichongkai/miniforge3/envs/afm-exp1",
+  "planned_python": "3.12",
+  "planned_torch_index": "https://download.pytorch.org/whl/cu128",
+  "installation_attempt": "bash install_conda_env.sh",
+  "failure": "curl: (6) Could not resolve host: github.com",
+  "additional_session_constraints": [
+    "Writable paths limited to project directory and /tmp; account root is outside writable roots.",
+    "No NVIDIA device nodes exposed in current execution session."
+  ],
+  "script_syntax_check": "bash -n install_conda_env.sh run_training.sh: passed"
+}

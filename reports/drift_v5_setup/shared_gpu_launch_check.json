@@ -1,0 +1,27 @@
+{
+  "checked_at": "2026-11-07T23:45:04+08:00",
+  "status": "passed",
+  "unit_tests": 50,
+  "variants_passed": 12,
+  "steps_per_variant": 30,
+  "loop_steps_total": 360,
+  "effective_optimizer_updates_total": 355,
+  "gpus": {
+    "0": {
+      "peak_used_mib": 19570,
+      "max_active_jobs": 3,
+      "peak_utilization_pct": 100
+    },
+    "1": {
+      "peak_used_mib": 14095,
+      "max_active_jobs": 3,
+      "peak_utilization_pct": 100
+    }
+  },
+  "load_report": "reports/generalization_v5_gpu_load/20261107_233954/summary.json",
+  "shared_gpu_supported": true,
+  "default_min_free_mib": 16384,
+  "utilization_does_not_block_admission": true,
+  "formal_training_started": false,
+  "tmux_command": "bash run_drift_v5.sh run"
+}
