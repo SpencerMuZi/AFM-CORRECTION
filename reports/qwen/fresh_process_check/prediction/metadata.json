@@ -1,0 +1,9 @@
+{
+  "input": "reports/qwen/fresh_process_check/input_raw_nm.csv",
+  "checkpoint": "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/fresh_process_check/zero_update_fixture",
+  "units": "height nm; dx original x pixels",
+  "x_pitch_nm": 1.0,
+  "y_pitch_nm": 5.5,
+  "transform": "corrected[y,x] = original_raw[y,x + dx[y]]; border padding",
+  "dx_mean_px": 4.1392115429639276e-11
+}

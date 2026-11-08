@@ -1,0 +1,74 @@
+{
+  "effective_batch": 8,
+  "measured_updates": 2,
+  "warmup_updates": 1,
+  "cases": [
+    {
+      "auxiliary": false,
+      "micro_batch": 1,
+      "accumulation": 8,
+      "mean_update_s": 0.8890515775419772,
+      "timings_s": [
+        0.9724277630448341,
+        0.8056753920391202
+      ],
+      "peak_allocated_gib": 0.2744412422180176
+    },
+    {
+      "auxiliary": false,
+      "micro_batch": 4,
+      "accumulation": 2,
+      "mean_update_s": 0.47164392308332026,
+      "timings_s": [
+        0.4713837991002947,
+        0.4719040470663458
+      ],
+      "peak_allocated_gib": 1.0623259544372559
+    },
+    {
+      "auxiliary": false,
+      "micro_batch": 8,
+      "accumulation": 1,
+      "mean_update_s": 0.46612138161435723,
+      "timings_s": [
+        0.4646850780118257,
+        0.4675576852168888
+      ],
+      "peak_allocated_gib": 2.097114086151123
+    },
+    {
+      "auxiliary": true,
+      "micro_batch": 1,
+      "accumulation": 8,
+      "mean_update_s": 2.9450860715005547,
+      "timings_s": [
+        2.916157130151987,
+        2.9740150128491223
+      ],
+      "peak_allocated_gib": 0.27567386627197266
+    },
+    {
+      "auxiliary": true,
+      "micro_batch": 4,
+      "accumulation": 2,
+      "mean_update_s": 1.7541602925630286,
+      "timings_s": [
+        1.7142083779908717,
+        1.7941122071351856
+      ],
+      "peak_allocated_gib": 1.065622329711914
+    },
+    {
+      "auxiliary": true,
+      "micro_batch": 8,
+      "accumulation": 1,
+      "mean_update_s": 1.7763493969105184,
+      "timings_s": [
+        1.7585115339607,
+        1.7941872598603368
+      ],
+      "peak_allocated_gib": 2.104226589202881
+    }
+  ],
+  "limitation": "Shared GPU, fixed in-memory TRAIN inputs; excludes online synthesis and validation"
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "variant": "aug_seed20261104",
+    "checkpoint_step": 19000,
+    "metrics": {
+      "test_id": 3.436474474015995,
+      "test_shape_ood": 4.283990847386627,
+      "test_drift_ood": 5.342814417555928,
+      "test_zero": 0.46454646150496876
+    },
+    "path": "/home/lichongkai/AFM_DriftCorrection_Exp1/runs/generalization_v2/aug_seed20261104/evaluation/all_metrics.json",
+    "sha256": "5a00a11d3c469811fb296b9f89d93a0e91fe3ac14ccc72e79b1385a151ab9197"
+  },
+  {
+    "variant": "baseline_seed20261104",
+    "checkpoint_step": 19500,
+    "metrics": {
+      "test_id": 2.2568258015671745,
+      "test_shape_ood": 5.541289742622111,
+      "test_drift_ood": 3.7123156059533358,
+      "test_zero": 1.356917391107841
+    },
+    "path": "/home/lichongkai/AFM_DriftCorrection_Exp1/runs/generalization_v2/baseline_seed20261104/evaluation/all_metrics.json",
+    "sha256": "f437caf4b8bbbaef57a51730494075b3e960c8baa997d63b2b64e8e3b605ea0c"
+  },
+  {
+    "variant": "combined_seed20261104",
+    "checkpoint_step": 14500,
+    "metrics": {
+      "test_id": 3.3806763322936604,
+      "test_shape_ood": 4.810738405471461,
+      "test_drift_ood": 5.361676771193743,
+      "test_zero": 0.6518678932387213
+    },
+    "path": "/home/lichongkai/AFM_DriftCorrection_Exp1/runs/generalization_v2/combined_seed20261104/evaluation/all_metrics.json",
+    "sha256": "1ab0df42b5781a96072b215f16debd2b19337e14e2e196aa34cfb3751da89ba8"
+  },
+  {
+    "variant": "matching_seed20261104",
+    "checkpoint_step": 18000,
+    "metrics": {
+      "test_id": 3.3233471483690664,
+      "test_shape_ood": 5.103765226486655,
+      "test_drift_ood": 4.067620325367898,
+      "test_zero": 1.2571444057605483
+    },
+    "path": "/home/lichongkai/AFM_DriftCorrection_Exp1/runs/generalization_v2/matching_seed20261104/evaluation/all_metrics.json",
+    "sha256": "79ede3e3a88ac4ba113e32ec6bc66e978803d247561a27e44b271794fa8585cf"
+  },
+  {
+    "variant": "regularized_seed20261104",
+    "checkpoint_step": 12500,
+    "metrics": {
+      "test_id": 3.4489706352178473,
+      "test_shape_ood": 4.325780674194296,
+      "test_drift_ood": 5.014347902499139,
+      "test_zero": 0.653306477851319
+    },
+    "path": "/home/lichongkai/AFM_DriftCorrection_Exp1/runs/generalization_v2/regularized_seed20261104/evaluation/all_metrics.json",
+    "sha256": "6dff475f5d6fac291199c45ec6eacf7e8aed6983380db2b5fa3f6219d3070ddb"
+  }
+]

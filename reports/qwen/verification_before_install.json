@@ -1,0 +1,25 @@
+{
+  "cpu_tests": {
+    "passed": 17,
+    "failed": 0,
+    "log": "reports/qwen/cpu_tests.log"
+  },
+  "numeric_full_size_preflight": {
+    "passed": true,
+    "optimizer_updates": 0,
+    "shape": [
+      1,
+      180
+    ],
+    "roundtrip_max_abs_px": 0.0,
+    "parameters": 523921,
+    "report": "reports/qwen/cpu_numeric_preflight_current/preflight.json"
+  },
+  "cli_help_checks_passed": 7,
+  "bash_syntax_checks_passed": 3,
+  "qwen_weights_downloaded": false,
+  "afm_training_started": false,
+  "gpu_preflight": "pending; current shell has no NVIDIA device and no external DNS",
+  "pinned_stack_runtime": "pending; run scripts/setup_qwen_env.sh then scripts/preflight_qwen.sh",
+  "user_authorized_network_and_gpu": true
+}

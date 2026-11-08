@@ -1,0 +1,118 @@
+{
+  "gpus": [
+    0,
+    1
+  ],
+  "jobs_per_gpu": 3,
+  "progress_every": 5,
+  "min_free_gib": 2.5,
+  "runtime_environment": {
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2",
+    "OPENBLAS_NUM_THREADS": "2"
+  },
+  "jobs": [
+    {
+      "name": "numeric_seed20261104",
+      "command": [
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/.envs/afm-qwen/bin/python",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/train_dino.py",
+        "--config",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/dino/parallel_validation_20261107/configs/numeric_seed20261104.json",
+        "--data",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/dino/validation_20261107/fixture_data",
+        "--output",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/dino/parallel_validation_20261107/runs/numeric_seed20261104",
+        "--progress",
+        "never"
+      ],
+      "output": "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/dino/parallel_validation_20261107/runs/numeric_seed20261104",
+      "initial_step": 0
+    },
+    {
+      "name": "frozen_seed20261104",
+      "command": [
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/.envs/afm-qwen/bin/python",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/train_dino.py",
+        "--config",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/dino/parallel_validation_20261107/configs/frozen_seed20261104.json",
+        "--data",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/dino/validation_20261107/fixture_data",
+        "--output",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/dino/parallel_validation_20261107/runs/frozen_seed20261104",
+        "--progress",
+        "never"
+      ],
+      "output": "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/dino/parallel_validation_20261107/runs/frozen_seed20261104",
+      "initial_step": 0
+    },
+    {
+      "name": "finetune_seed20261104",
+      "command": [
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/.envs/afm-qwen/bin/python",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/train_dino.py",
+        "--config",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/dino/parallel_validation_20261107/configs/finetune_seed20261104.json",
+        "--data",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/dino/validation_20261107/fixture_data",
+        "--output",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/dino/parallel_validation_20261107/runs/finetune_seed20261104",
+        "--progress",
+        "never"
+      ],
+      "output": "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/dino/parallel_validation_20261107/runs/finetune_seed20261104",
+      "initial_step": 0
+    },
+    {
+      "name": "numeric_seed20261105",
+      "command": [
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/.envs/afm-qwen/bin/python",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/train_dino.py",
+        "--config",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/dino/parallel_validation_20261107/configs/numeric_seed20261105.json",
+        "--data",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/dino/validation_20261107/fixture_data",
+        "--output",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/dino/parallel_validation_20261107/runs/numeric_seed20261105",
+        "--progress",
+        "never"
+      ],
+      "output": "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/dino/parallel_validation_20261107/runs/numeric_seed20261105",
+      "initial_step": 0
+    },
+    {
+      "name": "frozen_seed20261105",
+      "command": [
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/.envs/afm-qwen/bin/python",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/train_dino.py",
+        "--config",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/dino/parallel_validation_20261107/configs/frozen_seed20261105.json",
+        "--data",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/dino/validation_20261107/fixture_data",
+        "--output",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/dino/parallel_validation_20261107/runs/frozen_seed20261105",
+        "--progress",
+        "never"
+      ],
+      "output": "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/dino/parallel_validation_20261107/runs/frozen_seed20261105",
+      "initial_step": 0
+    },
+    {
+      "name": "finetune_seed20261105",
+      "command": [
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/.envs/afm-qwen/bin/python",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/train_dino.py",
+        "--config",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/dino/parallel_validation_20261107/configs/finetune_seed20261105.json",
+        "--data",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/dino/validation_20261107/fixture_data",
+        "--output",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/dino/parallel_validation_20261107/runs/finetune_seed20261105",
+        "--progress",
+        "never"
+      ],
+      "output": "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/dino/parallel_validation_20261107/runs/finetune_seed20261105",
+      "initial_step": 0
+    }
+  ]
+}

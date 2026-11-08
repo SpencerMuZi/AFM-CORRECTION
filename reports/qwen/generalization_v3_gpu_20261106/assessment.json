@@ -1,0 +1,204 @@
+{
+  "passed": true,
+  "formal_experiment_started": false,
+  "test_splits_read": [],
+  "unit_tests": 28,
+  "hardware": "NVIDIA GeForce RTX 4090 24 GB; shared GPUs",
+  "precision": "bf16",
+  "numeric_preflights": {
+    "baseline": {
+      "peak_allocated_gib": 1.0313186645507812,
+      "roundtrip_max_abs_px": 0.0
+    },
+    "geometry": {
+      "peak_allocated_gib": 1.0545501708984375,
+      "roundtrip_max_abs_px": 0.0
+    },
+    "robust": {
+      "peak_allocated_gib": 1.0584001541137695,
+      "roundtrip_max_abs_px": 0.0
+    }
+  },
+  "final_numeric_training": {
+    "step": 4,
+    "samples_seen": 32,
+    "auxiliary_samples": 96,
+    "skipped_updates": 0,
+    "peak_allocated_gib": 1.0625548362731934
+  },
+  "numeric_resume_max_parameter_difference": 1.6121775843203068e-06,
+  "vl": {
+    "frozen": {
+      "step": 2,
+      "skipped_updates": 0,
+      "geometry_unchanged": true,
+      "peak_allocated_gib": 8.363457202911377,
+      "decoder_change_l2": 0.05413386856712402,
+      "preflight_roundtrip_max_abs_px": 0.0,
+      "trainable_parameters": 285057
+    },
+    "lora": {
+      "step": 2,
+      "skipped_updates": 0,
+      "geometry_unchanged": true,
+      "peak_allocated_gib": 8.462334156036377,
+      "decoder_change_l2": 0.054519743302195445,
+      "preflight_roundtrip_max_abs_px": 0.0,
+      "trainable_parameters": 6183297,
+      "nonzero_lora_B_tensors": 144
+    }
+  },
+  "csv_vs_evaluation": {
+    "max_abs_dx_px": 0.0,
+    "max_abs_height_nm": 0.0
+  },
+  "numeric_inference": {
+    "median_single_image_ms": 26.960493065416813,
+    "p90_single_image_ms": 29.681732505559918,
+    "timed_images": 10,
+    "warmup_images": 3,
+    "includes": "render + processor + model",
+    "tokens": null,
+    "peak_allocated_gib": 0.07519054412841797
+  },
+  "numeric_fresh_reload_val_score_difference": 0.0,
+  "lora_inference": {
+    "median_single_image_ms": 3530.9996554860845,
+    "p90_single_image_ms": 3671.554891485721,
+    "timed_images": 10,
+    "warmup_images": 3,
+    "includes": "render + processor + model",
+    "tokens": {
+      "render_size": [
+        192,
+        384
+      ],
+      "image_grid_thw": [
+        [
+          1,
+          12,
+          24
+        ]
+      ],
+      "merge": 2,
+      "patch": 16,
+      "image_tokens": 72,
+      "sequence_length": 102,
+      "resize": "PIL bilinear from 180x384; processor do_resize=False; no padding"
+    },
+    "peak_allocated_gib": 8.384379386901855
+  },
+  "lora_fresh_reload_val_score_difference": 0.0,
+  "overfit_diagnostic": {
+    "scope": "Eight fixed TRAIN images; diagnostic, not generalization evidence; CPU FP32 evaluation of GPU BF16-trained weights",
+    "metrics": {
+      "initial": {
+        "train": {
+          "macro_dx_mae_px": 5.283440381288528,
+          "identity_macro_dx_mae_px": 0.004446888749953359,
+          "macro_gt_mean_abs_dx_px": 5.283139616250992,
+          "macro_predicted_mean_abs_dx_px": 0.005064214114099741,
+          "predicted_to_gt_amplitude_ratio": 0.0009585614770660549
+        },
+        "val": {
+          "macro_dx_mae_px": 4.5817980244755745,
+          "identity_macro_dx_mae_px": 0.004442534322151914,
+          "macro_gt_mean_abs_dx_px": 4.582358106970787,
+          "macro_predicted_mean_abs_dx_px": 0.004699880431871861,
+          "predicted_to_gt_amplitude_ratio": 0.0010256466915412605
+        }
+      },
+      "after_200_updates": {
+        "train": {
+          "macro_dx_mae_px": 3.245638177730143,
+          "identity_macro_dx_mae_px": 1.5827909409999847,
+          "macro_gt_mean_abs_dx_px": 5.283139616250992,
+          "macro_predicted_mean_abs_dx_px": 2.1033603250980377,
+          "predicted_to_gt_amplitude_ratio": 0.39812696197315695
+        },
+        "val": {
+          "macro_dx_mae_px": 4.604426696896553,
+          "identity_macro_dx_mae_px": 0.9617787972092628,
+          "macro_gt_mean_abs_dx_px": 4.582358106970787,
+          "macro_predicted_mean_abs_dx_px": 1.0262554213404655,
+          "predicted_to_gt_amplitude_ratio": 0.2239579267668545
+        }
+      }
+    }
+  },
+  "batch_benchmark": {
+    "effective_batch": 8,
+    "measured_updates": 2,
+    "warmup_updates": 1,
+    "cases": [
+      {
+        "auxiliary": false,
+        "micro_batch": 1,
+        "accumulation": 8,
+        "mean_update_s": 0.8890515775419772,
+        "timings_s": [
+          0.9724277630448341,
+          0.8056753920391202
+        ],
+        "peak_allocated_gib": 0.2744412422180176
+      },
+      {
+        "auxiliary": false,
+        "micro_batch": 4,
+        "accumulation": 2,
+        "mean_update_s": 0.47164392308332026,
+        "timings_s": [
+          0.4713837991002947,
+          0.4719040470663458
+        ],
+        "peak_allocated_gib": 1.0623259544372559
+      },
+      {
+        "auxiliary": false,
+        "micro_batch": 8,
+        "accumulation": 1,
+        "mean_update_s": 0.46612138161435723,
+        "timings_s": [
+          0.4646850780118257,
+          0.4675576852168888
+        ],
+        "peak_allocated_gib": 2.097114086151123
+      },
+      {
+        "auxiliary": true,
+        "micro_batch": 1,
+        "accumulation": 8,
+        "mean_update_s": 2.9450860715005547,
+        "timings_s": [
+          2.916157130151987,
+          2.9740150128491223
+        ],
+        "peak_allocated_gib": 0.27567386627197266
+      },
+      {
+        "auxiliary": true,
+        "micro_batch": 4,
+        "accumulation": 2,
+        "mean_update_s": 1.7541602925630286,
+        "timings_s": [
+          1.7142083779908717,
+          1.7941122071351856
+        ],
+        "peak_allocated_gib": 1.065622329711914
+      },
+      {
+        "auxiliary": true,
+        "micro_batch": 8,
+        "accumulation": 1,
+        "mean_update_s": 1.7763493969105184,
+        "timings_s": [
+          1.7585115339607,
+          1.7941872598603368
+        ],
+        "peak_allocated_gib": 2.104226589202881
+      }
+    ],
+    "limitation": "Shared GPU, fixed in-memory TRAIN inputs; excludes online synthesis and validation"
+  },
+  "legacy_training_sources_unchanged": true
+}

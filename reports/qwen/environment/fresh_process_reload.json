@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "optimizer_updates": 0,
+  "max_dx_difference_px": 0.0,
+  "max_corrected_difference_nm": 0.0,
+  "operation": "LoRA + new modules saved in one process, loaded and CSV inference checked in a second process",
+  "fixture_is_trained": false
+}

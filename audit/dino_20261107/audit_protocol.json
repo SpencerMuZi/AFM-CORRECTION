@@ -1,0 +1,19 @@
+{
+  "seed": 2026110701,
+  "counts": {
+    "test_id": 128,
+    "test_shape_ood": 48,
+    "test_drift_ood": 128,
+    "test_zero": 88
+  },
+  "manifests": {
+    "test_drift_ood.jsonl": "d92824c1be095c85d093a00a443fe3f7edb6211973924f5d63a76419f1f09859",
+    "test_shape_ood.jsonl": "79dc60ee93ebb24b8bf693600ce687913657af7970a6bc519e8692ebc26afd09",
+    "test_id.jsonl": "4d26025b714e02dc0c80569510a390b60d1ada490b93d519aba8fa50e5d1af18",
+    "test_zero.jsonl": "ede8b52f56a58141f61512e234c85def80897f68b03d30c9c963514cd7c2bea8",
+    "train.jsonl": "6bb6694a787739efa820114bf81bf6a7598e82659795445e192312ca1d3cf01f",
+    "val.jsonl": "fc6ba3f84edca61efa678582349caf362d9de25b144e2c442bedca619b54a1a4"
+  },
+  "purpose": "Prospective audit; freeze methods/checkpoints before reading audit results",
+  "limitation": "New surfaces from existing synthetic families, not new real AFM acquisitions"
+}

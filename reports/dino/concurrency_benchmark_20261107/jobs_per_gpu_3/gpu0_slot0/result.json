@@ -1,0 +1,9 @@
+{
+  "updates": 8,
+  "start": 1764396.02026168,
+  "end": 1764406.077264525,
+  "elapsed_s": 10.057002844987437,
+  "updates_per_second": 0.7954656196589743,
+  "peak_allocated_gib": 1.2245793342590332,
+  "peak_reserved_gib": 1.638671875
+}

@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "unit_tests": 35,
+  "real_gpu": true,
+  "all_five_variants_tested": true,
+  "micro_batch": 4,
+  "accumulation": 2,
+  "formal_started": false,
+  "old_formal_sources_unchanged": true,
+  "batch_precision_check": {
+    "initial_tf32": {
+      "matmul": false,
+      "cudnn": true
+    },
+    "bf16": {
+      "batch1_vs_batch4_max_abs_dx_px": 0.0004383288323879242,
+      "batch1_vs_batch4_mean_abs_dx_px": 0.00010545113036641851
+    },
+    "csv_max_abs_height_vs_original_warp_nm": 0.0,
+    "fp32_default": {
+      "batch1_vs_batch4_max_abs_dx_px": 3.3175572752952576e-05,
+      "batch1_vs_batch4_mean_abs_dx_px": 8.03827879281016e-06
+    },
+    "fp32_strict": {
+      "batch1_vs_batch4_max_abs_dx_px": 1.0689836926758289e-07,
+      "batch1_vs_batch4_mean_abs_dx_px": 2.373178986658786e-08
+    }
+  },
+  "new_audit_models_evaluated": 0,
+  "new_audit_total_images": 392,
+  "new_audit_independent_surfaces": 240,
+  "audit_surfaces_disjoint_from_all_original_splits": true,
+  "limitation": "Short functional checks only; no new generalization claim"
+}

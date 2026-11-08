@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "predictions_checked": 732,
+  "optimizer_updates_during_reporting": 0,
+  "max_saved_vs_report_dx_mae_delta_px": 1.9073486328125e-06,
+  "max_saved_vs_report_image_rmse_delta_nm": 3.814697265625e-06,
+  "max_gpu_saved_vs_independent_cpu_warp_delta_nm": 0.0012407302856445312,
+  "checks": [
+    "finite float32 arrays",
+    "expected dimensions",
+    "global dx mean fixed",
+    "same original GT mask",
+    "saved prediction metrics match canonical evaluator",
+    "corrected is original raw resampled using saved dx"
+  ]
+}

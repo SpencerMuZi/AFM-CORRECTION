@@ -1,0 +1,42 @@
+[
+  {
+    "split": "test_shape_ood",
+    "id": "audit2026110701__test_shape_ood__polygon_mesa__0001__d00",
+    "family": "polygon_mesa",
+    "reason": "Median tuned-DINO Shape OOD error",
+    "seed": 20261104,
+    "figure": "figures/example_01.png"
+  },
+  {
+    "split": "test_shape_ood",
+    "id": "audit2026110701__test_shape_ood__polygon_mesa__0002__d01",
+    "family": "polygon_mesa",
+    "reason": "Largest observed tuned-DINO gain relative to numeric",
+    "seed": 20261104,
+    "figure": "figures/example_02.png"
+  },
+  {
+    "split": "test_shape_ood",
+    "id": "audit2026110701__test_shape_ood__polygon_mesa__0005__d00",
+    "family": "polygon_mesa",
+    "reason": "Largest observed tuned-DINO minus numeric error difference",
+    "seed": 20261104,
+    "figure": "figures/example_03.png"
+  },
+  {
+    "split": "test_zero",
+    "id": "audit2026110701__test_zero__polygon_mesa__0006__d00",
+    "family": "polygon_mesa",
+    "reason": "Largest tuned-DINO false correction among held-out zero-drift shapes",
+    "seed": 20261104,
+    "figure": "figures/example_04.png"
+  },
+  {
+    "split": "test_drift_ood",
+    "id": "audit2026110701__test_drift_ood__periodic_grating__0006__d00",
+    "family": "periodic_grating",
+    "reason": "Median tuned-DINO Drift OOD error",
+    "seed": 20261104,
+    "figure": "figures/example_05.png"
+  }
+]

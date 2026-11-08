@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "predictions_checked": 2196,
+  "maxima": {
+    "dx_mae_px": 1.9073486328125e-06,
+    "image_rmse_nm": 1.9073486328125e-06,
+    "cpu_warp_nm": 0.0013239383697509766
+  },
+  "optimizer_updates_during_reporting": 0,
+  "mask": "original GT valid_mask",
+  "checks": [
+    "float32/shape/finite/global translation gauge",
+    "metrics match saved predictions",
+    "corrected height is original raw resampled using saved dx"
+  ]
+}

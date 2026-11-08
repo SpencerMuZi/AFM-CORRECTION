@@ -1,0 +1,255 @@
+{
+  "passed": true,
+  "optimizer_updates": 0,
+  "operation": "forward/backward + perturbed save/reload; NO training",
+  "environment": {
+    "python": "3.12.16",
+    "packages": {
+      "torch": "2.9.1+cu128",
+      "numpy": "2.2.6",
+      "transformers": "4.57.3",
+      "peft": "0.18.0",
+      "accelerate": "1.12.0",
+      "bitsandbytes": "0.48.2",
+      "torchvision": "0.24.1+cu128",
+      "Pillow": "12.0.0"
+    },
+    "device": "cuda:0",
+    "cuda_runtime": "12.8",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "cuda_visible_devices": "1",
+    "reproducibility": "Index-seeded data and saved RNG; CUDA grid_sample backward is not bitwise deterministic"
+  },
+  "config": {
+    "model": {
+      "mode": "frozen4bit",
+      "model_id": "Qwen/Qwen3-VL-4B-Instruct",
+      "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+      "local_files_only": true,
+      "image_height": 192,
+      "image_width": 384,
+      "dim": 128,
+      "channels": 24,
+      "radius": 16,
+      "rank": 8
+    },
+    "training": {
+      "seed": 20261104,
+      "steps": 1000,
+      "micro_batch": 1,
+      "accumulation": 8,
+      "workers": 2,
+      "precision": "bf16",
+      "head_lr": 0.0001,
+      "adapter_lr": 2e-05,
+      "weight_decay": 0.0001,
+      "warmup_steps": 500,
+      "eval_every": 250,
+      "save_every": 250,
+      "log_every": 10,
+      "overfit_count": 0,
+      "augmentation": {
+        "enabled": false
+      }
+    },
+    "loss": {
+      "difference": 0.5,
+      "image": 0.2,
+      "gradient": 0.1
+    },
+    "regularization": {
+      "identity": 0.0,
+      "equivariance": 0.0,
+      "every": 2
+    },
+    "selection": {
+      "identity_weight": 0.5
+    },
+    "protocol": {
+      "stage": "pilot",
+      "primary_samples": 8000,
+      "description": "same online samples/loss/selection; no held-out morphology/drift in training"
+    }
+  },
+  "provenance": {
+    "generation": {
+      "schema_version": 1,
+      "seed": 20261104,
+      "rows": 180,
+      "cols": 384,
+      "x_pitch_nm": 1.0,
+      "y_pitch_nm": 5.5,
+      "train_families": [
+        "periodic_grating",
+        "aperiodic_grating",
+        "isolated_lines",
+        "hole_array",
+        "steps_mesa",
+        "fractal",
+        "curved_lines",
+        "particles"
+      ],
+      "heldout_families": [
+        "rings",
+        "polygon_mesa",
+        "mixed"
+      ],
+      "surfaces_per_family": {
+        "train": 16,
+        "val": 4,
+        "test_id": 4,
+        "test_shape_ood": 12,
+        "test_drift_ood": 4,
+        "test_zero": 4
+      },
+      "drifts_per_surface": 2,
+      "zero_probability_train": 0.15,
+      "drift_max_px": 24.0,
+      "noise_sigma_nm": [
+        0.05,
+        0.4
+      ]
+    },
+    "manifests": {
+      "train": "6bb6694a787739efa820114bf81bf6a7598e82659795445e192312ca1d3cf01f",
+      "val": "fc6ba3f84edca61efa678582349caf362d9de25b144e2c442bedca619b54a1a4"
+    }
+  },
+  "sources": {
+    "afm_qwen/__init__.py": "54839b5f52b657c84965f070c5440d5b659d594067bb266e4592cf7c9b809a4a",
+    "afm_qwen/checkpoint.py": "9dcc3e9fddf7b995f0adf194a2a39e8a6dcf7948ee9187d1dd6ef786e3fcd1a1",
+    "afm_qwen/common.py": "6be4e4231d0a760622e2294456dad68eeb1151f9a2a86c4016faec4d6a6448c5",
+    "afm_qwen/evaluation.py": "6f779ca4086d05cc4d595419ff899716ee7f72cd333c7d6efef1179d1af3fbdf",
+    "afm_qwen/losses.py": "c7583788511f85fa08511c28439ba480e1f08fc4081472ce6a40482606719326",
+    "afm_qwen/model.py": "12939473809b213caa71ff5c897a6d23609e8e03f3a170a0e6a176935129d65f",
+    "afm_exp/__init__.py": "eed6f4d2063d00f379d39ade8eb3afe047aedb0aaf9f342fb52f097c4d9aa738",
+    "afm_exp/augmentation.py": "22bb60643897972c12b777f93ddb48f3cf206be8b695418763de0af3b9eba2c5",
+    "afm_exp/dataset.py": "f91bb29106ed6d7a75d72c0a236156d4eaf8eb0cc58c68bdfb9fe73b0a40a981",
+    "afm_exp/model.py": "e9b56a5c7318c9da363daa6d97d9a900fb669347c69de9ee3062fd5a5dec81d6",
+    "afm_exp/objectives.py": "7c440858e05150f641f4d9aacfd1e8ae2a548519f7bbdbb4369ed4ec2f490b05",
+    "afm_exp/synthesis.py": "84c06e396c56949de390561247ed8bc9e1658123e4ea0af617cfac5eced42b71",
+    "afm_exp/visualize.py": "8d0372dd7e9dfa90981b924a1587a3610421de6ecb8adce736c7263e7debc6c5",
+    "train_qwen.py": "91f1863fe28a089e1394e67a2e542119fb92f1274331be18d7bb7e9d24d4bc45",
+    "evaluate_qwen.py": "9a25fcb7a54f87ef78623e915b3054d47f0f4d54396d9ee5cfe28939f45eb4bc"
+  },
+  "fingerprint": "726d8481259dfccc5d50867e307be0eadbe91d6345ad4a99828ad77732b25f4a",
+  "loss": 7.171475410461426,
+  "parts": {
+    "curve": 6.94588041305542,
+    "difference": 0.43577003479003906,
+    "image": 0.0319383330643177,
+    "gradient": 0.013222312554717064,
+    "identity": 0.0,
+    "equivariance": 0.0
+  },
+  "shape": [
+    1,
+    180
+  ],
+  "gradients": {
+    "numeric.": {
+      "trainable_tensors": 14,
+      "gradient_tensors": 14,
+      "nonzero_tensors": 14
+    },
+    "decoder.": {
+      "trainable_tensors": 36,
+      "gradient_tensors": 36,
+      "nonzero_tensors": 36
+    },
+    "vision_project.": {
+      "trainable_tensors": 2,
+      "gradient_tensors": 2,
+      "nonzero_tensors": 2
+    }
+  },
+  "parameters": {
+    "groups": {
+      "new_modules": {
+        "total": 851729,
+        "trainable": 851729
+      },
+      "frozen_backbone": {
+        "total": 4437815808,
+        "trainable": 0
+      }
+    },
+    "trainable_names": [
+      "numeric.features.0.weight",
+      "numeric.features.0.bias",
+      "numeric.features.1.weight",
+      "numeric.features.1.bias",
+      "numeric.features.3.weight",
+      "numeric.features.3.bias",
+      "numeric.features.4.weight",
+      "numeric.features.4.bias",
+      "numeric.features.6.weight",
+      "numeric.features.6.bias",
+      "numeric.features.7.weight",
+      "numeric.features.7.bias",
+      "numeric.rows.0.weight",
+      "numeric.rows.0.bias",
+      "decoder.coords.0.weight",
+      "decoder.coords.0.bias",
+      "decoder.coords.2.weight",
+      "decoder.coords.2.bias",
+      "decoder.cross.in_proj_weight",
+      "decoder.cross.in_proj_bias",
+      "decoder.cross.out_proj.weight",
+      "decoder.cross.out_proj.bias",
+      "decoder.norm.weight",
+      "decoder.norm.bias",
+      "decoder.context.layers.0.self_attn.in_proj_weight",
+      "decoder.context.layers.0.self_attn.in_proj_bias",
+      "decoder.context.layers.0.self_attn.out_proj.weight",
+      "decoder.context.layers.0.self_attn.out_proj.bias",
+      "decoder.context.layers.0.linear1.weight",
+      "decoder.context.layers.0.linear1.bias",
+      "decoder.context.layers.0.linear2.weight",
+      "decoder.context.layers.0.linear2.bias",
+      "decoder.context.layers.0.norm1.weight",
+      "decoder.context.layers.0.norm1.bias",
+      "decoder.context.layers.0.norm2.weight",
+      "decoder.context.layers.0.norm2.bias",
+      "decoder.context.layers.1.self_attn.in_proj_weight",
+      "decoder.context.layers.1.self_attn.in_proj_bias",
+      "decoder.context.layers.1.self_attn.out_proj.weight",
+      "decoder.context.layers.1.self_attn.out_proj.bias",
+      "decoder.context.layers.1.linear1.weight",
+      "decoder.context.layers.1.linear1.bias",
+      "decoder.context.layers.1.linear2.weight",
+      "decoder.context.layers.1.linear2.bias",
+      "decoder.context.layers.1.norm1.weight",
+      "decoder.context.layers.1.norm1.bias",
+      "decoder.context.layers.1.norm2.weight",
+      "decoder.context.layers.1.norm2.bias",
+      "decoder.out.weight",
+      "decoder.out.bias",
+      "vision_project.weight",
+      "vision_project.bias"
+    ],
+    "total": 4438667537,
+    "trainable": 851729,
+    "backbone_used": "vision + all language layers; lm_head omitted"
+  },
+  "tokens": {
+    "render_size": [
+      192,
+      384
+    ],
+    "image_grid_thw": [
+      [
+        1,
+        12,
+        24
+      ]
+    ],
+    "merge": 2,
+    "patch": 16,
+    "image_tokens": 72,
+    "sequence_length": 102,
+    "resize": "PIL bilinear from 180x384; processor do_resize=False; no padding"
+  },
+  "peak_allocated_gib": 4.134768962860107,
+  "roundtrip_max_abs_px": 0.0
+}

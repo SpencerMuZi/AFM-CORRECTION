@@ -1,0 +1,49 @@
+{
+  "status": "complete",
+  "gpus": [
+    0,
+    1
+  ],
+  "jobs_per_gpu": 3,
+  "completed": [
+    {
+      "name": "numeric_seed20261105",
+      "gpu": 1,
+      "exit_code": 0,
+      "log": "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/dino/parallel_validation_20261107/launcher_logs/numeric_seed20261105.log"
+    },
+    {
+      "name": "numeric_seed20261104",
+      "gpu": 0,
+      "exit_code": 0,
+      "log": "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/dino/parallel_validation_20261107/launcher_logs/numeric_seed20261104.log"
+    },
+    {
+      "name": "frozen_seed20261104",
+      "gpu": 1,
+      "exit_code": 0,
+      "log": "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/dino/parallel_validation_20261107/launcher_logs/frozen_seed20261104.log"
+    },
+    {
+      "name": "finetune_seed20261105",
+      "gpu": 1,
+      "exit_code": 0,
+      "log": "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/dino/parallel_validation_20261107/launcher_logs/finetune_seed20261105.log"
+    },
+    {
+      "name": "finetune_seed20261104",
+      "gpu": 0,
+      "exit_code": 0,
+      "log": "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/dino/parallel_validation_20261107/launcher_logs/finetune_seed20261104.log"
+    },
+    {
+      "name": "frozen_seed20261105",
+      "gpu": 0,
+      "exit_code": 0,
+      "log": "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/dino/parallel_validation_20261107/launcher_logs/frozen_seed20261105.log"
+    }
+  ],
+  "failed": [],
+  "stopped": [],
+  "pending": []
+}

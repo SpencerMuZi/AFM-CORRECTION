@@ -1,0 +1,37 @@
+{
+  "scope": "Eight fixed TRAIN images; diagnostic, not generalization evidence; CPU FP32 evaluation of GPU BF16-trained weights",
+  "metrics": {
+    "initial": {
+      "train": {
+        "macro_dx_mae_px": 5.283440381288528,
+        "identity_macro_dx_mae_px": 0.004446888749953359,
+        "macro_gt_mean_abs_dx_px": 5.283139616250992,
+        "macro_predicted_mean_abs_dx_px": 0.005064214114099741,
+        "predicted_to_gt_amplitude_ratio": 0.0009585614770660549
+      },
+      "val": {
+        "macro_dx_mae_px": 4.5817980244755745,
+        "identity_macro_dx_mae_px": 0.004442534322151914,
+        "macro_gt_mean_abs_dx_px": 4.582358106970787,
+        "macro_predicted_mean_abs_dx_px": 0.004699880431871861,
+        "predicted_to_gt_amplitude_ratio": 0.0010256466915412605
+      }
+    },
+    "after_200_updates": {
+      "train": {
+        "macro_dx_mae_px": 3.245638177730143,
+        "identity_macro_dx_mae_px": 1.5827909409999847,
+        "macro_gt_mean_abs_dx_px": 5.283139616250992,
+        "macro_predicted_mean_abs_dx_px": 2.1033603250980377,
+        "predicted_to_gt_amplitude_ratio": 0.39812696197315695
+      },
+      "val": {
+        "macro_dx_mae_px": 4.604426696896553,
+        "identity_macro_dx_mae_px": 0.9617787972092628,
+        "macro_gt_mean_abs_dx_px": 4.582358106970787,
+        "macro_predicted_mean_abs_dx_px": 1.0262554213404655,
+        "predicted_to_gt_amplitude_ratio": 0.2239579267668545
+      }
+    }
+  }
+}

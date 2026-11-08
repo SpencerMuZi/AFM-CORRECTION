@@ -1,0 +1,337 @@
+{
+  "status": "passed",
+  "physical_gpu": 0,
+  "stages": {
+    "preflight_baseline": {
+      "exit_code": 0,
+      "elapsed_s": 8.014446184039116,
+      "command": [
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/.envs/afm-qwen/bin/python",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/train_generalization.py",
+        "--config",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/configs/baseline.json",
+        "--data",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/fixture_data",
+        "--output",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/preflight_baseline",
+        "--progress",
+        "never",
+        "--preflight"
+      ],
+      "log": "preflight_baseline.log"
+    },
+    "preflight_geometry": {
+      "exit_code": 0,
+      "elapsed_s": 8.481096748961136,
+      "command": [
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/.envs/afm-qwen/bin/python",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/train_generalization.py",
+        "--config",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/configs/geometry.json",
+        "--data",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/fixture_data",
+        "--output",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/preflight_geometry",
+        "--progress",
+        "never",
+        "--preflight"
+      ],
+      "log": "preflight_geometry.log"
+    },
+    "preflight_aug": {
+      "exit_code": 0,
+      "elapsed_s": 9.320654498878866,
+      "command": [
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/.envs/afm-qwen/bin/python",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/train_generalization.py",
+        "--config",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/configs/aug.json",
+        "--data",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/fixture_data",
+        "--output",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/preflight_aug",
+        "--progress",
+        "never",
+        "--preflight"
+      ],
+      "log": "preflight_aug.log"
+    },
+    "preflight_regularized": {
+      "exit_code": 0,
+      "elapsed_s": 9.936867018928751,
+      "command": [
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/.envs/afm-qwen/bin/python",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/train_generalization.py",
+        "--config",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/configs/regularized.json",
+        "--data",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/fixture_data",
+        "--output",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/preflight_regularized",
+        "--progress",
+        "never",
+        "--preflight"
+      ],
+      "log": "preflight_regularized.log"
+    },
+    "preflight_robust": {
+      "exit_code": 0,
+      "elapsed_s": 10.39027061802335,
+      "command": [
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/.envs/afm-qwen/bin/python",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/train_generalization.py",
+        "--config",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/configs/robust.json",
+        "--data",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/fixture_data",
+        "--output",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/preflight_robust",
+        "--progress",
+        "never",
+        "--preflight"
+      ],
+      "log": "preflight_robust.log"
+    },
+    "numeric_smoke": {
+      "exit_code": 0,
+      "elapsed_s": 13.022123830858618,
+      "command": [
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/.envs/afm-qwen/bin/python",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/train_generalization.py",
+        "--config",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/configs/numeric_smoke.json",
+        "--data",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/fixture_data",
+        "--output",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/numeric_smoke",
+        "--progress",
+        "never",
+        "--stop-after",
+        "2"
+      ],
+      "log": "numeric_smoke.log"
+    },
+    "numeric_resume": {
+      "exit_code": 0,
+      "elapsed_s": 13.757668150123209,
+      "command": [
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/.envs/afm-qwen/bin/python",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/train_generalization.py",
+        "--config",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/configs/numeric_smoke.json",
+        "--data",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/fixture_data",
+        "--output",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/numeric_smoke",
+        "--resume",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/numeric_smoke/last",
+        "--progress",
+        "never"
+      ],
+      "log": "numeric_resume.log"
+    },
+    "numeric_continuous": {
+      "exit_code": 0,
+      "elapsed_s": 13.035378050990403,
+      "command": [
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/.envs/afm-qwen/bin/python",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/train_generalization.py",
+        "--config",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/configs/numeric_smoke.json",
+        "--data",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/fixture_data",
+        "--output",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/numeric_continuous",
+        "--progress",
+        "never"
+      ],
+      "log": "numeric_continuous.log"
+    },
+    "overfit_diagnostic": {
+      "exit_code": 0,
+      "elapsed_s": 40.50644520903006,
+      "command": [
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/.envs/afm-qwen/bin/python",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/train_generalization.py",
+        "--config",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/configs/overfit_diagnostic.json",
+        "--data",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/fixture_data",
+        "--output",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/overfit_diagnostic",
+        "--progress",
+        "never"
+      ],
+      "log": "overfit_diagnostic.log"
+    },
+    "numeric_evaluation": {
+      "exit_code": 0,
+      "elapsed_s": 11.463404131121933,
+      "command": [
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/.envs/afm-qwen/bin/python",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/evaluate_generalization.py",
+        "--checkpoint",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/numeric_smoke/best",
+        "--data",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/fixture_data",
+        "--output",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/numeric_evaluation",
+        "--splits",
+        "val"
+      ],
+      "log": "numeric_evaluation.log"
+    },
+    "preflight_frozen": {
+      "exit_code": 0,
+      "elapsed_s": 54.82377043412998,
+      "command": [
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/.envs/afm-qwen/bin/python",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/train_generalization.py",
+        "--config",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/configs/frozen_smoke.json",
+        "--data",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/fixture_data",
+        "--output",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/preflight_frozen",
+        "--progress",
+        "never",
+        "--preflight",
+        "--init-geometry",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/numeric_smoke/best"
+      ],
+      "log": "preflight_frozen.log"
+    },
+    "frozen_smoke": {
+      "exit_code": 0,
+      "elapsed_s": 108.03954186011106,
+      "command": [
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/.envs/afm-qwen/bin/python",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/train_generalization.py",
+        "--config",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/configs/frozen_smoke.json",
+        "--data",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/fixture_data",
+        "--output",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/frozen_smoke",
+        "--progress",
+        "never",
+        "--init-geometry",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/numeric_smoke/best"
+      ],
+      "log": "frozen_smoke.log"
+    },
+    "preflight_lora": {
+      "exit_code": 0,
+      "elapsed_s": 72.72780543612316,
+      "command": [
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/.envs/afm-qwen/bin/python",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/train_generalization.py",
+        "--config",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/configs/lora_smoke.json",
+        "--data",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/fixture_data",
+        "--output",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/preflight_lora",
+        "--progress",
+        "never",
+        "--preflight",
+        "--init-geometry",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/numeric_smoke/best"
+      ],
+      "log": "preflight_lora.log"
+    },
+    "lora_smoke": {
+      "exit_code": 0,
+      "elapsed_s": 121.00974493892863,
+      "command": [
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/.envs/afm-qwen/bin/python",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/train_generalization.py",
+        "--config",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/configs/lora_smoke.json",
+        "--data",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/fixture_data",
+        "--output",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/lora_smoke",
+        "--progress",
+        "never",
+        "--init-geometry",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/numeric_smoke/best",
+        "--stop-after",
+        "1"
+      ],
+      "log": "lora_smoke.log"
+    },
+    "lora_resume": {
+      "exit_code": 0,
+      "elapsed_s": 115.74887323915027,
+      "command": [
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/.envs/afm-qwen/bin/python",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/train_generalization.py",
+        "--config",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/configs/lora_smoke.json",
+        "--data",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/fixture_data",
+        "--output",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/lora_smoke",
+        "--resume",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/lora_smoke/last",
+        "--progress",
+        "never"
+      ],
+      "log": "lora_resume.log"
+    },
+    "lora_evaluation": {
+      "exit_code": 0,
+      "elapsed_s": 139.4805541660171,
+      "command": [
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/.envs/afm-qwen/bin/python",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/evaluate_generalization.py",
+        "--checkpoint",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/lora_smoke/best",
+        "--data",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/fixture_data",
+        "--output",
+        "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/lora_evaluation",
+        "--splits",
+        "val"
+      ],
+      "log": "lora_evaluation.log"
+    }
+  },
+  "scope": "GPU correctness, short optimizer/restart checks and eight-image training diagnostic; no formal experiment",
+  "test_splits_read": [],
+  "started_at": "2026-11-06T18:17:16+0800",
+  "fixture": {
+    "train_images": 8,
+    "val_images": 8,
+    "families": [
+      "periodic_grating",
+      "aperiodic_grating",
+      "isolated_lines",
+      "hole_array",
+      "steps_mesa",
+      "fractal",
+      "curved_lines",
+      "particles"
+    ],
+    "balanced": true
+  },
+  "numeric_resume_max_parameter_difference": 1.6121775843203068e-06,
+  "frozen": {
+    "step": 2,
+    "skipped_updates": 0,
+    "auxiliary_samples": 6,
+    "geometry_unchanged": true,
+    "peak_allocated_gib": 8.363457202911377,
+    "elapsed_s": 89.63959176605567
+  },
+  "lora": {
+    "step": 2,
+    "skipped_updates": 0,
+    "auxiliary_samples": 6,
+    "geometry_unchanged": true,
+    "peak_allocated_gib": 8.462334156036377,
+    "elapsed_s": 167.93866036483087
+  },
+  "completed_at": "2026-11-06T18:29:47+0800"
+}

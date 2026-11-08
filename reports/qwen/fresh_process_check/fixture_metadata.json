@@ -1,0 +1,4 @@
+{
+  "optimizer_updates": 0,
+  "purpose": "fresh-process serialization/inference check, not a trained checkpoint"
+}

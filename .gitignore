@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+.envs/
+.cache/
+runs/
+data
+
+# Local credentials and tool state
+.aws/
+.codex/
+.agents/
+.env
+.env.*
+# Downloaded weights and numerical experiment artifacts
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.npz
+*.npy
+*.whl
+*.log
+*_nm.csv

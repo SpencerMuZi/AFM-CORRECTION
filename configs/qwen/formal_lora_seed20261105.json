@@ -1,0 +1,51 @@
+{
+  "model": {
+    "mode": "lora",
+    "model_id": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+    "local_files_only": true,
+    "image_height": 192,
+    "image_width": 384,
+    "dim": 128,
+    "channels": 24,
+    "radius": 16,
+    "rank": 8
+  },
+  "training": {
+    "seed": 20261105,
+    "steps": 20000,
+    "micro_batch": 1,
+    "accumulation": 8,
+    "workers": 2,
+    "precision": "bf16",
+    "head_lr": 0.0001,
+    "adapter_lr": 2e-05,
+    "weight_decay": 0.0001,
+    "warmup_steps": 500,
+    "eval_every": 500,
+    "save_every": 500,
+    "log_every": 10,
+    "overfit_count": 0,
+    "augmentation": {
+      "enabled": false
+    }
+  },
+  "loss": {
+    "difference": 0.5,
+    "image": 0.2,
+    "gradient": 0.1
+  },
+  "regularization": {
+    "identity": 0.0,
+    "equivariance": 0.0,
+    "every": 2
+  },
+  "selection": {
+    "identity_weight": 0.5
+  },
+  "protocol": {
+    "stage": "formal",
+    "primary_samples": 160000,
+    "description": "same online samples/loss/selection; no held-out morphology/drift in training"
+  }
+}

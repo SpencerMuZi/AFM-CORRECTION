@@ -1,0 +1,42 @@
+[
+  {
+    "split": "test_shape_ood",
+    "id": "test_shape_ood__polygon_mesa__0006__d01",
+    "family": "polygon_mesa",
+    "seed": 20261104,
+    "reason": "Median Shape OOD error",
+    "figure": "figures/example_01.png"
+  },
+  {
+    "split": "test_shape_ood",
+    "id": "test_shape_ood__mixed__0006__d01",
+    "family": "mixed",
+    "seed": 20261104,
+    "reason": "Largest observed Shape OOD gain vs raw",
+    "figure": "figures/example_02.png"
+  },
+  {
+    "split": "test_shape_ood",
+    "id": "test_shape_ood__polygon_mesa__0001__d01",
+    "family": "polygon_mesa",
+    "seed": 20261104,
+    "reason": "Largest observed Shape OOD degradation vs raw",
+    "figure": "figures/example_03.png"
+  },
+  {
+    "split": "test_zero",
+    "id": "test_zero__polygon_mesa__0001__d00",
+    "family": "polygon_mesa",
+    "seed": 20261104,
+    "reason": "Largest zero-drift false correction in held-out shapes",
+    "figure": "figures/example_04.png"
+  },
+  {
+    "split": "test_drift_ood",
+    "id": "test_drift_ood__periodic_grating__0000__d00",
+    "family": "periodic_grating",
+    "seed": 20261104,
+    "reason": "Median Drift OOD error",
+    "figure": "figures/example_05.png"
+  }
+]

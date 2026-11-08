@@ -1,0 +1,61 @@
+{
+  "model": {
+    "architecture": "dino_v1",
+    "mode": "random_frozen",
+    "channels": 24,
+    "dim": 64,
+    "radius": 24,
+    "encoder": "row",
+    "matching": "hybrid",
+    "freeze_geometry": false,
+    "model_id": "facebook/dinov2-small",
+    "revision": "ed25f3a31f01632728cabb09d1542f84ab7b0056",
+    "local_files_only": true,
+    "asset_dir": "assets/dinov2_small",
+    "initialization_seed": 20261105
+  },
+  "training": {
+    "seed": 20261105,
+    "steps": 1000,
+    "micro_batch": 4,
+    "accumulation": 2,
+    "workers": 2,
+    "precision": "bf16",
+    "head_lr": 0.0003,
+    "weight_decay": 0.0001,
+    "warmup_steps": 200,
+    "eval_every": 500,
+    "save_every": 500,
+    "log_every": 10,
+    "overfit_count": 0,
+    "augmentation": {
+      "enabled": true,
+      "texture_probability": 0.5,
+      "natural_bend_probability": 0.35
+    },
+    "backbone_lr": 1e-05
+  },
+  "loss": {
+    "difference": 0.5,
+    "image": 0.2,
+    "gradient": 0.1,
+    "multiscale": 0.2
+  },
+  "regularization": {
+    "identity": 0.05,
+    "equivariance": 0.05,
+    "counterfactual": 0.2,
+    "every": 4,
+    "start_after": 500
+  },
+  "selection": {
+    "identity_weight": 0.5
+  },
+  "protocol": {
+    "stage": "pilot",
+    "variant": "random_frozen",
+    "heldout_train_families": [],
+    "primary_samples": 8000,
+    "description": "DINOv2 transfer; all variants use the same robust numeric training data, losses, primary budget and selection; no test-driven selection"
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "passed": true,
+  "optimizer_updates": 0,
+  "operation": "forward/backward + perturbed save/reload; NO training",
+  "environment": {
+    "python": "3.12.16",
+    "packages": {
+      "torch": "2.11.0+cu128",
+      "numpy": "2.5.4",
+      "transformers": null,
+      "peft": null,
+      "accelerate": null,
+      "bitsandbytes": null,
+      "torchvision": null,
+      "Pillow": "12.3.0"
+    },
+    "device": "cpu",
+    "cuda_runtime": "12.8",
+    "gpu": null,
+    "cuda_visible_devices": "0,1",
+    "reproducibility": "Index-seeded data and saved RNG; CUDA grid_sample backward is not bitwise deterministic"
+  },
+  "config": {
+    "model": {
+      "mode": "numeric",
+      "model_id": "Qwen/Qwen3-VL-4B-Instruct",
+      "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+      "local_files_only": true,
+      "image_height": 192,
+      "image_width": 384,
+      "dim": 128,
+      "channels": 24,
+      "radius": 16,
+      "rank": 8
+    },
+    "training": {
+      "seed": 20261104,
+      "steps": 1000,
+      "micro_batch": 1,
+      "accumulation": 8,
+      "workers": 2,
+      "precision": "bf16",
+      "head_lr": 0.0001,
+      "adapter_lr": 2e-05,
+      "weight_decay": 0.0001,
+      "warmup_steps": 500,
+      "eval_every": 250,
+      "save_every": 250,
+      "log_every": 10,
+      "overfit_count": 0,
+      "augmentation": {
+        "enabled": false
+      }
+    },
+    "loss": {
+      "difference": 0.5,
+      "image": 0.2,
+      "gradient": 0.1
+    },
+    "regularization": {
+      "identity": 0.0,
+      "equivariance": 0.0,
+      "every": 2
+    },
+    "selection": {
+      "identity_weight": 0.5
+    },
+    "protocol": {
+      "stage": "pilot",
+      "primary_samples": 8000,
+      "description": "same online samples/loss/selection; no held-out morphology/drift in training"
+    }
+  },
+  "provenance": {
+    "generation": {
+      "schema_version": 1,
+      "seed": 20261104,
+      "rows": 180,
+      "cols": 384,
+      "x_pitch_nm": 1.0,
+      "y_pitch_nm": 5.5,
+      "train_families": [
+        "periodic_grating",
+        "aperiodic_grating",
+        "isolated_lines",
+        "hole_array",
+        "steps_mesa",
+        "fractal",
+        "curved_lines",
+        "particles"
+      ],
+      "heldout_families": [
+        "rings",
+        "polygon_mesa",
+        "mixed"
+      ],
+      "surfaces_per_family": {
+        "train": 16,
+        "val": 4,
+        "test_id": 4,
+        "test_shape_ood": 12,
+        "test_drift_ood": 4,
+        "test_zero": 4
+      },
+      "drifts_per_surface": 2,
+      "zero_probability_train": 0.15,
+      "drift_max_px": 24.0,
+      "noise_sigma_nm": [
+        0.05,
+        0.4
+      ]
+    },
+    "manifests": {
+      "train": "6bb6694a787739efa820114bf81bf6a7598e82659795445e192312ca1d3cf01f",
+      "val": "fc6ba3f84edca61efa678582349caf362d9de25b144e2c442bedca619b54a1a4"
+    }
+  },
+  "sources": {
+    "afm_qwen/__init__.py": "54839b5f52b657c84965f070c5440d5b659d594067bb266e4592cf7c9b809a4a",
+    "afm_qwen/checkpoint.py": "9dcc3e9fddf7b995f0adf194a2a39e8a6dcf7948ee9187d1dd6ef786e3fcd1a1",
+    "afm_qwen/common.py": "6be4e4231d0a760622e2294456dad68eeb1151f9a2a86c4016faec4d6a6448c5",
+    "afm_qwen/evaluation.py": "6f779ca4086d05cc4d595419ff899716ee7f72cd333c7d6efef1179d1af3fbdf",
+    "afm_qwen/losses.py": "c7583788511f85fa08511c28439ba480e1f08fc4081472ce6a40482606719326",
+    "afm_qwen/model.py": "252cad6a5277503e6c16d10591103d3c6cc97655c938d5711e6e46fdee137857",
+    "afm_exp/__init__.py": "eed6f4d2063d00f379d39ade8eb3afe047aedb0aaf9f342fb52f097c4d9aa738",
+    "afm_exp/augmentation.py": "22bb60643897972c12b777f93ddb48f3cf206be8b695418763de0af3b9eba2c5",
+    "afm_exp/dataset.py": "f91bb29106ed6d7a75d72c0a236156d4eaf8eb0cc58c68bdfb9fe73b0a40a981",
+    "afm_exp/model.py": "e9b56a5c7318c9da363daa6d97d9a900fb669347c69de9ee3062fd5a5dec81d6",
+    "afm_exp/objectives.py": "7c440858e05150f641f4d9aacfd1e8ae2a548519f7bbdbb4369ed4ec2f490b05",
+    "afm_exp/synthesis.py": "84c06e396c56949de390561247ed8bc9e1658123e4ea0af617cfac5eced42b71",
+    "afm_exp/visualize.py": "8d0372dd7e9dfa90981b924a1587a3610421de6ecb8adce736c7263e7debc6c5",
+    "train_qwen.py": "c6af3082332ec37295330c2ac6a8a4bb12e06129012c991fea8cb543192440dc",
+    "evaluate_qwen.py": "9a25fcb7a54f87ef78623e915b3054d47f0f4d54396d9ee5cfe28939f45eb4bc"
+  },
+  "fingerprint": "add2c691e7344480f7f1005aab746bdc1f30a5aeab23963908f70ad512d882b2",
+  "loss": 7.1702094078063965,
+  "parts": {
+    "curve": 6.944626808166504,
+    "difference": 0.4357469081878662,
+    "image": 0.03193480521440506,
+    "gradient": 0.013221224769949913,
+    "identity": 0.0,
+    "equivariance": 0.0
+  },
+  "shape": [
+    1,
+    180
+  ],
+  "gradients": {
+    "numeric.": {
+      "trainable_tensors": 14,
+      "gradient_tensors": 14,
+      "nonzero_tensors": 14
+    },
+    "decoder.": {
+      "trainable_tensors": 36,
+      "gradient_tensors": 36,
+      "nonzero_tensors": 36
+    }
+  },
+  "parameters": {
+    "groups": {
+      "new_modules": {
+        "total": 523921,
+        "trainable": 523921
+      }
+    },
+    "trainable_names": [
+      "numeric.features.0.weight",
+      "numeric.features.0.bias",
+      "numeric.features.1.weight",
+      "numeric.features.1.bias",
+      "numeric.features.3.weight",
+      "numeric.features.3.bias",
+      "numeric.features.4.weight",
+      "numeric.features.4.bias",
+      "numeric.features.6.weight",
+      "numeric.features.6.bias",
+      "numeric.features.7.weight",
+      "numeric.features.7.bias",
+      "numeric.rows.0.weight",
+      "numeric.rows.0.bias",
+      "decoder.coords.0.weight",
+      "decoder.coords.0.bias",
+      "decoder.coords.2.weight",
+      "decoder.coords.2.bias",
+      "decoder.cross.in_proj_weight",
+      "decoder.cross.in_proj_bias",
+      "decoder.cross.out_proj.weight",
+      "decoder.cross.out_proj.bias",
+      "decoder.norm.weight",
+      "decoder.norm.bias",
+      "decoder.context.layers.0.self_attn.in_proj_weight",
+      "decoder.context.layers.0.self_attn.in_proj_bias",
+      "decoder.context.layers.0.self_attn.out_proj.weight",
+      "decoder.context.layers.0.self_attn.out_proj.bias",
+      "decoder.context.layers.0.linear1.weight",
+      "decoder.context.layers.0.linear1.bias",
+      "decoder.context.layers.0.linear2.weight",
+      "decoder.context.layers.0.linear2.bias",
+      "decoder.context.layers.0.norm1.weight",
+      "decoder.context.layers.0.norm1.bias",
+      "decoder.context.layers.0.norm2.weight",
+      "decoder.context.layers.0.norm2.bias",
+      "decoder.context.layers.1.self_attn.in_proj_weight",
+      "decoder.context.layers.1.self_attn.in_proj_bias",
+      "decoder.context.layers.1.self_attn.out_proj.weight",
+      "decoder.context.layers.1.self_attn.out_proj.bias",
+      "decoder.context.layers.1.linear1.weight",
+      "decoder.context.layers.1.linear1.bias",
+      "decoder.context.layers.1.linear2.weight",
+      "decoder.context.layers.1.linear2.bias",
+      "decoder.context.layers.1.norm1.weight",
+      "decoder.context.layers.1.norm1.bias",
+      "decoder.context.layers.1.norm2.weight",
+      "decoder.context.layers.1.norm2.bias",
+      "decoder.out.weight",
+      "decoder.out.bias"
+    ],
+    "total": 523921,
+    "trainable": 523921,
+    "backbone_used": "none"
+  },
+  "tokens": null,
+  "peak_allocated_gib": null,
+  "roundtrip_max_abs_px": 0.0
+}

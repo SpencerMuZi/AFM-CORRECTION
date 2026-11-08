@@ -1,0 +1,154 @@
+{
+  "completed_at": "2026-11-06T01:18:40.244451+08:00",
+  "installed_environment": "/home/lichongkai/AFM_DriftCorrection_Exp2/.envs/afm-qwen",
+  "environment": {
+    "python": "3.12.16",
+    "packages": {
+      "torch": "2.9.1+cu128",
+      "numpy": "2.2.6",
+      "transformers": "4.57.3",
+      "peft": "0.18.0",
+      "accelerate": "1.12.0",
+      "bitsandbytes": "0.48.2",
+      "torchvision": "0.24.1+cu128",
+      "Pillow": "12.0.0"
+    },
+    "device": "cuda:0",
+    "cuda_runtime": "12.8",
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "cuda_visible_devices": "0,1",
+    "reproducibility": "Index-seeded data and saved RNG; CUDA grid_sample backward is not bitwise deterministic"
+  },
+  "unit_tests": {
+    "passed": 18,
+    "failed": 0,
+    "log": "reports/qwen/environment/unit_tests.log"
+  },
+  "dependency_check": "passed",
+  "tiny_hf_peft_check": {
+    "passed": true,
+    "model": "tiny RANDOM Qwen3-VL; not pretrained 4B",
+    "optimizer_updates": 0,
+    "checks": [
+      "multimodal hidden state",
+      "LoRA target names",
+      "non-reentrant checkpointing + backward",
+      "frozen base",
+      "perturbed adapter save/reload"
+    ],
+    "environment": {
+      "python": "3.12.16",
+      "packages": {
+        "torch": "2.9.1+cu128",
+        "numpy": "2.2.6",
+        "transformers": "4.57.3",
+        "peft": "0.18.0",
+        "accelerate": "1.12.0",
+        "bitsandbytes": "0.48.2",
+        "torchvision": "0.24.1+cu128",
+        "Pillow": "12.0.0"
+      },
+      "device": "cpu",
+      "cuda_runtime": "12.8",
+      "gpu": null,
+      "cuda_visible_devices": "0,1",
+      "reproducibility": "Index-seeded data and saved RNG; CUDA grid_sample backward is not bitwise deterministic"
+    }
+  },
+  "qwen_weights_downloaded": true,
+  "pinned_model": {
+    "model_id": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+    "snapshot": "/home/lichongkai/AFM_DriftCorrection_Exp2/.cache/huggingface/hub/models--Qwen--Qwen3-VL-4B-Instruct/snapshots/ebb281ec70b05090aa6165b016eac8ec08e71b17",
+    "weights": {
+      "model-00002-of-00002.safetensors": {
+        "size_bytes": 3908490048,
+        "sha256": "046296a2a387efb43b0c997d5833c789604d168834f6e0d3064bf7bb13d002a6"
+      },
+      "model-00001-of-00002.safetensors": {
+        "size_bytes": 4967229296,
+        "sha256": "30a01a0556622645a3cce87b655bbbbbc1f170c196099f1b666c93202c3339a9"
+      }
+    },
+    "sha256_verification_log": "reports/qwen/model_download_ranges16.log"
+  },
+  "gpu_preflights": {
+    "numeric": {
+      "passed": true,
+      "optimizer_updates": 0,
+      "peak_allocated_gib": 0.1865534782409668,
+      "trainable_parameters": 523921,
+      "output_shape": [
+        1,
+        180
+      ],
+      "image_tokens": null,
+      "roundtrip_max_abs_px": 0.0,
+      "report": "reports/qwen/preflight_numeric_20261106_011245_718898/preflight.json"
+    },
+    "frozen": {
+      "passed": true,
+      "optimizer_updates": 0,
+      "peak_allocated_gib": 8.455700874328613,
+      "trainable_parameters": 851729,
+      "output_shape": [
+        1,
+        180
+      ],
+      "image_tokens": 72,
+      "roundtrip_max_abs_px": 0.0,
+      "report": "reports/qwen/preflight_frozen_20261106_011315_719129/preflight.json"
+    },
+    "lora": {
+      "passed": true,
+      "optimizer_updates": 0,
+      "peak_allocated_gib": 8.499646186828613,
+      "trainable_parameters": 6749969,
+      "output_shape": [
+        1,
+        180
+      ],
+      "image_tokens": 72,
+      "roundtrip_max_abs_px": 0.0,
+      "report": "reports/qwen/preflight_lora_20261106_011252_718956/preflight.json"
+    },
+    "frozen4bit": {
+      "passed": true,
+      "optimizer_updates": 0,
+      "peak_allocated_gib": 4.134768962860107,
+      "trainable_parameters": 851729,
+      "output_shape": [
+        1,
+        180
+      ],
+      "image_tokens": 72,
+      "roundtrip_max_abs_px": 0.0,
+      "report": "reports/qwen/preflight_frozen4bit_20261106_011404_719417/preflight.json"
+    },
+    "qlora": {
+      "passed": true,
+      "optimizer_updates": 0,
+      "peak_allocated_gib": 5.486151218414307,
+      "trainable_parameters": 6749969,
+      "output_shape": [
+        1,
+        180
+      ],
+      "image_tokens": 72,
+      "roundtrip_max_abs_px": 0.0,
+      "report": "reports/qwen/preflight_qlora_20261106_011336_719265/preflight.json"
+    }
+  },
+  "fresh_process_reload": {
+    "passed": true,
+    "optimizer_updates": 0,
+    "max_dx_difference_px": 0.0,
+    "max_corrected_difference_nm": 0.0,
+    "operation": "LoRA + new modules saved in one process, loaded and CSV inference checked in a second process",
+    "fixture_is_trained": false
+  },
+  "afm_training_started": false,
+  "afm_optimizer_updates": 0,
+  "formal_test_evaluation_performed": false,
+  "training_outputs": "No training runs created; zero-update fixture is under reports/qwen/fresh_process_check only"
+}

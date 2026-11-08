@@ -1,0 +1,42 @@
+{
+  "cases": [
+    {
+      "jobs_per_gpu": 1,
+      "jobs_total": 2,
+      "active_span_s": 8.188171152025461,
+      "total_measured_updates": 16,
+      "aggregate_updates_per_second": 1.9540382953575868,
+      "mean_individual_update_s": 1.0103110691852635,
+      "max_process_allocated_gib": 1.2245793342590332,
+      "max_process_reserved_gib": 1.638671875
+    },
+    {
+      "jobs_per_gpu": 2,
+      "jobs_total": 4,
+      "active_span_s": 9.187825714005157,
+      "total_measured_updates": 32,
+      "aggregate_updates_per_second": 3.4828697230533945,
+      "mean_individual_update_s": 1.0590036772482563,
+      "max_process_allocated_gib": 1.2245793342590332,
+      "max_process_reserved_gib": 1.638671875
+    },
+    {
+      "jobs_per_gpu": 3,
+      "jobs_total": 6,
+      "active_span_s": 10.453668182017282,
+      "total_measured_updates": 48,
+      "aggregate_updates_per_second": 4.591689650391913,
+      "mean_individual_update_s": 1.2858893386001,
+      "max_process_allocated_gib": 1.2245793342590332,
+      "max_process_reserved_gib": 1.638671875
+    }
+  ],
+  "gpus": [
+    0,
+    1
+  ],
+  "cpu_threads": 2,
+  "scope": "DINO finetune, fixed TRAIN inputs, effective batch 8, 25% full auxiliary updates; shared GPUs; excludes online synthesis/validation",
+  "formal_training": false,
+  "best_observed_jobs_per_gpu": 3
+}

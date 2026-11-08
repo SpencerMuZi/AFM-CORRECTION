@@ -1,0 +1,7 @@
+{
+  "url": "https://download-r2.pytorch.org/whl/cu128/torch-2.9.1%2Bcu128-cp312-cp312-manylinux_2_28_x86_64.whl",
+  "sha256": "7cb4018f4ce68b61fd3ef87dc1c4ca520731c7b5b200e360ad47b612d7844063",
+  "size": 900881648,
+  "http_status": 206,
+  "content_range": "bytes 0-1023/900881648"
+}

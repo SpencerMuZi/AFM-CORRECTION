@@ -1,0 +1,30 @@
+{
+  "audit": {
+    "passed": true,
+    "predictions_checked": 5880,
+    "maxima": {
+      "mae_px": 2.86102294921875e-06,
+      "image_rmse_nm": 3.814697265625e-06,
+      "cpu_warp_nm": 0.001598358154296875
+    },
+    "checks": [
+      "finite float32 dimensions and displacement gauge",
+      "original GT valid_mask metrics",
+      "saved corrected height equals original raw warp within CPU/GPU numerical tolerance"
+    ]
+  },
+  "legacy": {
+    "passed": true,
+    "predictions_checked": 3660,
+    "maxima": {
+      "mae_px": 1.9073486328125e-06,
+      "image_rmse_nm": 1.9073486328125e-06,
+      "cpu_warp_nm": 0.0013238191604614258
+    },
+    "checks": [
+      "finite float32 dimensions and displacement gauge",
+      "original GT valid_mask metrics",
+      "saved corrected height equals original raw warp within CPU/GPU numerical tolerance"
+    ]
+  }
+}

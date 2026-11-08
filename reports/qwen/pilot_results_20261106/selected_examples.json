@@ -1,0 +1,83 @@
+[
+  {
+    "split": "test_id",
+    "id": "test_id__curved_lines__0003__d00",
+    "family": "curved_lines",
+    "reason": "Typical ID: closest to median per-image LoRA MAE",
+    "lora_gain_px": 0.031273841857910156,
+    "lora_dx_mae_px": 4.479923725128174,
+    "figure": "example_01_test_id_curved_lines.png"
+  },
+  {
+    "split": "test_shape_ood",
+    "id": "test_shape_ood__mixed__0009__d01",
+    "family": "mixed",
+    "reason": "Typical Shape OOD: closest to median per-image LoRA MAE",
+    "lora_gain_px": 0.02078390121459961,
+    "lora_dx_mae_px": 4.249095916748047,
+    "figure": "example_02_test_shape_ood_mixed.png"
+  },
+  {
+    "split": "test_drift_ood",
+    "id": "test_drift_ood__curved_lines__0003__d01",
+    "family": "curved_lines",
+    "reason": "Typical Drift OOD: closest to median per-image LoRA MAE",
+    "lora_gain_px": 0.008307456970214844,
+    "lora_dx_mae_px": 6.304084777832031,
+    "figure": "example_03_test_drift_ood_curved_lines.png"
+  },
+  {
+    "split": "test_shape_ood",
+    "id": "test_shape_ood__polygon_mesa__0009__d00",
+    "family": "polygon_mesa",
+    "reason": "Largest observed LoRA improvement vs raw (exploratory selection)",
+    "lora_gain_px": 1.0894708633422852,
+    "lora_dx_mae_px": 9.87123966217041,
+    "figure": "example_04_test_shape_ood_polygon_mesa.png"
+  },
+  {
+    "split": "test_shape_ood",
+    "id": "test_shape_ood__rings__0001__d01",
+    "family": "rings",
+    "reason": "Largest observed LoRA degradation vs raw (exploratory selection)",
+    "lora_gain_px": -0.20877408981323242,
+    "lora_dx_mae_px": 6.8639092445373535,
+    "figure": "example_05_test_shape_ood_rings.png"
+  },
+  {
+    "split": "test_zero",
+    "id": "test_zero__polygon_mesa__0001__d00",
+    "family": "polygon_mesa",
+    "reason": "Largest zero-drift false correction among held-out shape families",
+    "lora_gain_px": -0.5060464143753052,
+    "lora_dx_mae_px": 0.5060464143753052,
+    "figure": "example_06_test_zero_polygon_mesa.png"
+  },
+  {
+    "split": "test_zero",
+    "id": "test_zero__particles__0001__d00",
+    "family": "particles",
+    "reason": "Typical zero-drift case: median false-correction MAE",
+    "lora_gain_px": -0.13782504200935364,
+    "lora_dx_mae_px": 0.13782504200935364,
+    "figure": "example_07_test_zero_particles.png"
+  },
+  {
+    "split": "test_drift_ood",
+    "id": "test_drift_ood__aperiodic_grating__0002__d01",
+    "family": "aperiodic_grating",
+    "reason": "Held-out jump drift: closest to median LoRA MAE",
+    "lora_gain_px": -0.01731729507446289,
+    "lora_dx_mae_px": 5.551150798797607,
+    "figure": "example_08_test_drift_ood_aperiodic_grating.png"
+  },
+  {
+    "split": "test_shape_ood",
+    "id": "test_shape_ood__rings__0007__d01",
+    "family": "rings",
+    "reason": "Held-out rings: median LoRA MAE; physical aspect shown",
+    "lora_gain_px": 0.011056661605834961,
+    "lora_dx_mae_px": 2.7637293338775635,
+    "figure": "example_09_test_shape_ood_rings.png"
+  }
+]

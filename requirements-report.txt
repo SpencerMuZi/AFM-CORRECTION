@@ -1,0 +1,3 @@
+# Install after scripts/setup_qwen_env.sh; preserve the training stack.
+-r requirements-qwen.txt
+matplotlib==3.10.8

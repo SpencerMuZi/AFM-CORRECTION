@@ -1,0 +1,9 @@
+{
+  "input": "reports/qwen/generalization_v3_gpu_20261106/csv_fixture_raw_nm.csv",
+  "checkpoint": "/home/lichongkai/AFM_DriftCorrection_Exp2/reports/qwen/generalization_v3_gpu_20261106/lora_smoke/checkpoints/step_000001_samples_000000001_6d4ad493",
+  "units": "height nm; dx original x pixels",
+  "x_pitch_nm": 1.0,
+  "y_pitch_nm": 5.5,
+  "transform": "corrected[y,x] = original_raw[y,x + dx[y]]; border padding",
+  "dx_mean_px": -3.311369234371142e-10
+}
