@@ -1,0 +1,11 @@
+# Install a compatible CUDA build of torch and torchvision before these packages.
+accelerate==1.15.0
+bitsandbytes==0.50.2
+huggingface_hub==2.4.0
+matplotlib==3.11.2
+numpy==2.5.4
+peft==0.21.3
+Pillow==12.3.0
+scanning-drift-corr==1.0.1
+scipy==1.18.1
+transformers==5.23.0

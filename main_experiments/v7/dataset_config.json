@@ -1,0 +1,47 @@
+{
+  "dataset_id": "icme2027_afm_drift_v2_20261205",
+  "seed": 20261205,
+  "shape": [180, 384],
+  "surfaces_per_class": {"train": 1024, "validation": 128, "test": 128},
+  "train_views_per_surface": 4,
+  "fixed_angles_deg": [0, 90],
+  "noise_sigma_nm": [0.02, 0.2],
+  "x_amplitude_bands_nm": [[0.1, 5.0], [5.0, 30.0], [30.0, 50.0]],
+  "x_band_probabilities": [0.20, 0.65, 0.15],
+  "y_amplitude_nm": [2.0, 35.0],
+  "max_y_gradient": 0.35,
+  "morphologies": {
+    "A": {
+      "name": "圆形凸点阵列",
+      "reference": "01_圆形凸点阵列_ASM.jpg",
+      "fov_nm": [850, 1150],
+      "periods_across": [22, 26],
+      "diameter_fraction": [0.63, 0.80],
+      "height_nm": [12, 45],
+      "edge_nm": [4, 9],
+      "texture_amplitude_nm": [0.10, 0.40]
+    },
+    "B": {
+      "name": "平行线格栅",
+      "reference": "02_平行线格栅_ASM.jpg",
+      "fov_nm": [850, 1150],
+      "periods_across": [14, 18],
+      "width_fraction": [0.32, 0.49],
+      "height_nm": [35, 60],
+      "edge_nm": [5, 10],
+      "line_roughness_nm": [0.30, 1.20],
+      "texture_amplitude_nm": [0.10, 0.45]
+    },
+    "C": {
+      "name": "交错圆孔阵列",
+      "reference": "04_交错圆孔阵列_ParkSystems.jpg",
+      "fov_nm": [9500, 10500],
+      "column_pitch_nm": [2400, 2700],
+      "row_pitch_nm": [2750, 3050],
+      "diameter_nm": [1950, 2300],
+      "depth_nm": [3000, 6000],
+      "edge_nm": [150, 280],
+      "texture_amplitude_nm": [1, 6]
+    }
+  }
+}

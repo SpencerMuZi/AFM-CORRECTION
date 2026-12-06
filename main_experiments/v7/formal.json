@@ -1,0 +1,11 @@
+{
+  "dataset": "dataset_v2",
+  "seed": 20261205,
+  "epochs": 6,
+  "effective_batch": 8,
+  "workers": 2,
+  "precision": "bf16",
+  "max_y_gradient": 0.35,
+  "numeric": {"micro_batch": 1, "head_lr": 0.0003, "search_radius": 64, "slope_limit_nm": 120, "residual_limit_nm": 40},
+  "qwen": {"micro_batch": 1, "head_lr": 0.0003, "lora_lr": 0.00005, "model_id": "Qwen/Qwen3-VL-4B-Instruct", "quantization": "nf4", "lora_rank": 16, "lora_alpha": 32}
+}
